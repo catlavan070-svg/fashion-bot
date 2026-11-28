@@ -1,93 +1,54 @@
-2026-11-28 16:06:48,335 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
-2026-11-28 16:06:48,349 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,350 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,374 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
-2026-11-28 16:06:48,437 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,477 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,523 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,538 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,552 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-11-28 16:06:48,553 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
+2026-11-28 22:29:44,296 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,320 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
+2026-11-28 22:29:44,321 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
+2026-11-28 22:29:44,322 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,324 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,464 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,473 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,488 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
+2026-11-28 22:29:44,490 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,493 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-11-28 22:29:44,593 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-11-28 16:06:48,554 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
-2026-11-28 16:06:48,556 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,689 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,875 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,876 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,993 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,994 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 16:06:48,995 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:06:53,233 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:06:58,237 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:03,237 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-11-28 16:07:03,237 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
+2026-11-28 22:29:44,595 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,620 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,802 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,990 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-28 22:29:44,992 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-28 22:29:45,086 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
+2026-11-28 22:29:45,124 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-28 22:29:49,181 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:29:54,184 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:29:59,182 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:30:04,185 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-11-28 22:30:04,185 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-11-28 16:07:08,234 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:13,234 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:18,329 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:18,329 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
+2026-11-28 22:30:09,183 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:30:14,248 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:30:14,248 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 16:07:23,278 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:23,278 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
+2026-11-28 22:30:19,215 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:30:19,216 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 16:07:33,324 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:33,324 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
+2026-11-28 22:30:24,229 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:30:24,229 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 16:07:38,278 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 16:07:38,278 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
+2026-11-28 22:30:34,234 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-28 22:30:34,234 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 16:07:38,279 [INFO] bot.sources: Fetched 275 articles from all sources
-2026-11-28 16:07:38,409 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM0FUX2VkblMtUXVOWU5TcDJaR1RDNFNmSTVhbG1NMWEyT1dWaVFvcUN6S1pURE53aHZvQWlNMlJXNXdYQ0xBZTFFZ0RBdHVuTk5NSjV6WW5zUlNaSFpOd1l3THhQWmwtLVdMRExwN0ZhaFVsaGY3VWlrS3cxOXptWG51WDNmUTYwSXUybFA0b21qRHpqMDZ0WXpUakdMVDRkNGszVkJKcEF2d1B3RUZEN25ldERvdnVQZWRkT2FZZ2gtRzFSbHFVdFJ4VjIzLTBScXQtWHBGOTdyTDN2X1lEZzhqMXNFbG5xVjZIRUlXVzhLQ2I4QmNv?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:38,498 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM0FUX2VkblMtUXVOWU5TcDJaR1RDNFNmSTVhbG1NMWEyT1dWaVFvcUN6S1pURE53aHZvQWlNMlJXNXdYQ0xBZTFFZ0RBdHVuTk5NSjV6WW5zUlNaSFpOd1l3THhQWmwtLVdMRExwN0ZhaFVsaGY3VWlrS3cxOXptWG51WDNmUTYwSXUybFA0b21qRHpqMDZ0WXpUakdMVDRkNGszVkJKcEF2d1B3RUZEN25ldERvdnVQZWRkT2FZZ2gtRzFSbHFVdFJ4VjIzLTBScXQtWHBGOTdyTDN2X1lEZzhqMXNFbG5xVjZIRUlXVzhLQ2I4QmNv?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:38,530 [INFO] __main__: Queued without images (text reserve): Not Chanel, Not Dior: The Perfumes Helen Mirren, 81, Actually Wears, and the Jo Malone Scent She Says Won't 'Overpower Anyone' - Grazia
-2026-11-28 16:07:38,534 [INFO] __main__: Candidate queued: [Google News] Not Chanel, Not Dior: The Perfumes Helen Mirren, 81, Actually Wears, and the Jo Malone Scent She Says Won't 'Overpower Anyone' - Grazia
-2026-11-28 16:07:38,696 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxPaXB5ZlpUR1RCd3lOYWVKdHVyWkUtMWZqWG1ZN05vc3lpLThwZ1VVT0I1QVJlRk1IUnB3LUFySWQ5VjQ0Y3V0bm5NM0p1N2dGbTNoWDNwWlpielNvdnVRMmFMQ2VZMm10RGN5QnRiRmEzT0pmWFdtSy14MHJubko4MHFwSl9kMWFPOW9IenJ3MXhsR19Qc3FJM0MtelBlZw?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:38,773 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxPaXB5ZlpUR1RCd3lOYWVKdHVyWkUtMWZqWG1ZN05vc3lpLThwZ1VVT0I1QVJlRk1IUnB3LUFySWQ5VjQ0Y3V0bm5NM0p1N2dGbTNoWDNwWlpielNvdnVRMmFMQ2VZMm10RGN5QnRiRmEzT0pmWFdtSy14MHJubko4MHFwSl9kMWFPOW9IenJ3MXhsR19Qc3FJM0MtelBlZw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:38,807 [INFO] __main__: Queued without images (text reserve): Dior Johnson, Riley Kugel combine for 48 as UCF topples Georgia - Field Level Media
-2026-11-28 16:07:38,809 [INFO] __main__: Candidate queued: [Google News] Dior Johnson, Riley Kugel combine for 48 as UCF topples Georgia - Field Level Media
-2026-11-28 16:07:38,910 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM09XM1pnWUE2M2xZczEwdFFiVUt1OFlHRjVncGlsU0hFQzlYWVRSODdSd2ZFd1VlSHd3Q0NEN1NuSlBQRjFWd1laTFFjVHZlWDQtbmxLS1l3MnFJVkdYUzlkbjRDWFlFRlVjV3ljVmJPY2VWd3pjd0lSNFd2R3NyUXhCNEU0T0RoNzh0QmY0SngteTU4bTAwdlZJRjFIbEc1elJ2SjBPSUpVcHhqQlVRTy0xS3ZkeU9BRHFhdFBaR1A1V0p2cVktVHF4OVFTaF9KSWU3LWY5ZTJ5QnJCVWgyYmVHUnl4UXZiTUVjYllR?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:39,018 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM09XM1pnWUE2M2xZczEwdFFiVUt1OFlHRjVncGlsU0hFQzlYWVRSODdSd2ZFd1VlSHd3Q0NEN1NuSlBQRjFWd1laTFFjVHZlWDQtbmxLS1l3MnFJVkdYUzlkbjRDWFlFRlVjV3ljVmJPY2VWd3pjd0lSNFd2R3NyUXhCNEU0T0RoNzh0QmY0SngteTU4bTAwdlZJRjFIbEc1elJ2SjBPSUpVcHhqQlVRTy0xS3ZkeU9BRHFhdFBaR1A1V0p2cVktVHF4OVFTaF9KSWU3LWY5ZTJ5QnJCVWgyYmVHUnl4UXZiTUVjYllR?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:39,042 [INFO] __main__: Queued without images (text reserve): Dior Johnson, Riley Kugel combine for 48 as UCF topples Georgia - The Daily News | Texas' Oldest Newspaper
-2026-11-28 16:07:39,045 [INFO] __main__: Candidate queued: [Google News] Dior Johnson, Riley Kugel combine for 48 as UCF topples Georgia - The Daily News | Texas' Oldest Newspaper
-2026-11-28 16:07:39,158 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiggJBVV95cUxNUG5KSURHVHZyT05IUEFHeVFvVENGVlpidzBWVUlVZXRuZXkxUXMtU1VZb092cjhYb0M4LVFuSzlFUTRXc2dTVEJxRTZ4QmF2SjFMTGdFU0tBUUVHRWlPSVhXV0ZGOE9KVEE4SGpMRUhBVWtWU3VLQ2RmeU16Qldfb0VTc0lvSWx5TmFURmNqRDZKbTUwelhlNGFyTTRFakV2WXMxdGFPQmowM3JySUN3OGFoRElHR1UwRDYtX0Y3TjhmWjlUZFVHSXpYMl81N1Iycm9aNkx3QVVoa2lVM3BNS0x5OEpLbFU4Z3pYTUtzelhGZnpWMGRaQnVZM3F0aXlEWEE?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:39,222 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiggJBVV95cUxNUG5KSURHVHZyT05IUEFHeVFvVENGVlpidzBWVUlVZXRuZXkxUXMtU1VZb092cjhYb0M4LVFuSzlFUTRXc2dTVEJxRTZ4QmF2SjFMTGdFU0tBUUVHRWlPSVhXV0ZGOE9KVEE4SGpMRUhBVWtWU3VLQ2RmeU16Qldfb0VTc0lvSWx5TmFURmNqRDZKbTUwelhlNGFyTTRFakV2WXMxdGFPQmowM3JySUN3OGFoRElHR1UwRDYtX0Y3TjhmWjlUZFVHSXpYMl81N1Iycm9aNkx3QVVoa2lVM3BNS0x5OEpLbFU4Z3pYTUtzelhGZnpWMGRaQnVZM3F0aXlEWEE?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:39,252 [INFO] __main__: Queued without images (text reserve): A Historic Collaboration: Dior Sauvage Special Reserve Comes in a Baccarat Flacon of Mouth-Blown Crystal, in a Numbered Edition - Paris Select Book
-2026-11-28 16:07:39,254 [INFO] __main__: Candidate queued: [Google News] A Historic Collaboration: Dior Sauvage Special Reserve Comes in a Baccarat Flacon of Mouth-Blown Crystal, in a Numbered Edition - Paris Select Book
-2026-11-28 16:07:39,362 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMW1aRm1WMXVkTWQ3aHRiaC1OcHE1OGRHOFBDZl9sVmt3QjNBZ3hRLVBVWF9EMmtsRnhIeEFYYjRSckI5aTc1U1ZSUWFId3Jnd1FoTXFkUVMxUFpGRTUxOEpFQkVFbUljX3pBdHZJcHljZHBsZUN4alFURDE5WFNIdUV3WnBJUk9uUmw4OEs4bDJzVmNsbTY3Z1lGSVlRVzBKZFlHNVFuc3RxMzU4QVRNR1NQT21LekhlRjVUa2g3MFU5U1pSYnpKYVRsaDhzcEdmOE5MVnV0eVV5UXdraWZ0OGJVZGx3X3M?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:39,445 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMW1aRm1WMXVkTWQ3aHRiaC1OcHE1OGRHOFBDZl9sVmt3QjNBZ3hRLVBVWF9EMmtsRnhIeEFYYjRSckI5aTc1U1ZSUWFId3Jnd1FoTXFkUVMxUFpGRTUxOEpFQkVFbUljX3pBdHZJcHljZHBsZUN4alFURDE5WFNIdUV3WnBJUk9uUmw4OEs4bDJzVmNsbTY3Z1lGSVlRVzBKZFlHNVFuc3RxMzU4QVRNR1NQT21LekhlRjVUa2g3MFU5U1pSYnpKYVRsaDhzcEdmOE5MVnV0eVV5UXdraWZ0OGJVZGx3X3M?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:39,473 [INFO] __main__: Queued without images (text reserve): Jonathan Anderson on bringing Dior to Dublin: ‘It feels like coming full circle. It is deeply personal’ - The Irish Times
-2026-11-28 16:07:39,475 [INFO] __main__: Candidate queued: [Google News] Jonathan Anderson on bringing Dior to Dublin: ‘It feels like coming full circle. It is deeply personal’ - The Irish Times
-2026-11-28 16:07:39,573 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiW0FVX3lxTE1paC0yZm9vdkNFWVp5WmgwZGtPTjg3bThoSlhMVWxTeGZxU2ZtSndMYzFvTDVhUFBMamw0eEFQVVVXUWNtR3I0QTdFSWxFSW44bVYzVDRZQ1BZM2M?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:39,650 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiW0FVX3lxTE1paC0yZm9vdkNFWVp5WmgwZGtPTjg3bThoSlhMVWxTeGZxU2ZtSndMYzFvTDVhUFBMamw0eEFQVVVXUWNtR3I0QTdFSWxFSW44bVYzVDRZQ1BZM2M?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:39,676 [INFO] __main__: Queued without images (text reserve): Fri, Nov 27, 2026: The Devil Wears Prada Edges Out Davis Cup Tennis with 1.8m Viewers - FormatBiz
-2026-11-28 16:07:39,678 [INFO] __main__: Candidate queued: [Google News] Fri, Nov 27, 2026: The Devil Wears Prada Edges Out Davis Cup Tennis with 1.8m Viewers - FormatBiz
-2026-11-28 16:07:39,788 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxPODBQc1d4Smx0OXFFRHlXaFlRTGluNlRMVGVnNXRUWEh6QmhGOHYwWVB1WnZxOTdMWlN4UmE5RkpGNEZkbG5VZWZlQXVpcXFoS2ZJRVdPdVExbHV0TEc2b1l4dVJ2MW9HNWxDOHlxZ0dJY1hqNUxDd2lvZnhxZnh3bmcyQVJXckxic1U3LVd0azdCRlAtRUhQUkJyczRreHkzc0p5RXR4Rk5taGV2QUFWMA?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:39,862 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxPODBQc1d4Smx0OXFFRHlXaFlRTGluNlRMVGVnNXRUWEh6QmhGOHYwWVB1WnZxOTdMWlN4UmE5RkpGNEZkbG5VZWZlQXVpcXFoS2ZJRVdPdVExbHV0TEc2b1l4dVJ2MW9HNWxDOHlxZ0dJY1hqNUxDd2lvZnhxZnh3bmcyQVJXckxic1U3LVd0azdCRlAtRUhQUkJyczRreHkzc0p5RXR4Rk5taGV2QUFWMA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:39,887 [INFO] __main__: Queued without images (text reserve): Latto Styles Versace Medusa Chain as a Belt Over Lace-up Fringe Pants - Yahoo
-2026-11-28 16:07:39,889 [INFO] __main__: Candidate queued: [Google News] Latto Styles Versace Medusa Chain as a Belt Over Lace-up Fringe Pants - Yahoo
-2026-11-28 16:07:39,996 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqcHNjTWlFU1AwSkdXMkZEaTlaczJCcVZKOFZ4cm5MUW5pWC1SbjN4b1c2RHh1djJhRUNkWkhWV19QeFE2RVlQZDFtUi1RVDdaenlWeGZjNk5ldFhaZ0JKOA?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:07:40,066 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqcHNjTWlFU1AwSkdXMkZEaTlaczJCcVZKOFZ4cm5MUW5pWC1SbjN4b1c2RHh1djJhRUNkWkhWV19QeFE2RVlQZDFtUi1RVDdaenlWeGZjNk5ldFhaZ0JKOA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:07:40,095 [INFO] __main__: Queued without images (text reserve): Gianni Versace | Death, House, Partner, Killer, Biography, Fashion Designs, & Facts - Britannica
-2026-11-28 16:07:40,097 [INFO] __main__: Candidate queued: [Google News] Gianni Versace | Death, House, Partner, Killer, Biography, Fashion Designs, & Facts - Britannica
-2026-11-28 16:07:40,097 [INFO] __main__: New candidates this cycle: 8
-2026-11-28 16:07:40,099 [INFO] __main__: Голод: беру текстовый пост из резерва без фото
-2026-11-28 16:07:40,099 [INFO] __main__: Picked for posting: A Historic Collaboration: Dior Sauvage Special Reserve Comes in a Baccarat Flacon of Mouth-Blown Crystal, in a Numbered Edition - Paris Select Book
-2026-11-28 16:07:40,124 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
-2026-11-28 16:14:56,311 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
-2026-11-28 16:14:56,441 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiggJBVV95cUxNUG5KSURHVHZyT05IUEFHeVFvVENGVlpidzBWVUlVZXRuZXkxUXMtU1VZb092cjhYb0M4LVFuSzlFUTRXc2dTVEJxRTZ4QmF2SjFMTGdFU0tBUUVHRWlPSVhXV0ZGOE9KVEE4SGpMRUhBVWtWU3VLQ2RmeU16Qldfb0VTc0lvSWx5TmFURmNqRDZKbTUwelhlNGFyTTRFakV2WXMxdGFPQmowM3JySUN3OGFoRElHR1UwRDYtX0Y3TjhmWjlUZFVHSXpYMl81N1Iycm9aNkx3QVVoa2lVM3BNS0x5OEpLbFU4Z3pYTUtzelhGZnpWMGRaQnVZM3F0aXlEWEE?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:14:56,504 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiggJBVV95cUxNUG5KSURHVHZyT05IUEFHeVFvVENGVlpidzBWVUlVZXRuZXkxUXMtU1VZb092cjhYb0M4LVFuSzlFUTRXc2dTVEJxRTZ4QmF2SjFMTGdFU0tBUUVHRWlPSVhXV0ZGOE9KVEE4SGpMRUhBVWtWU3VLQ2RmeU16Qldfb0VTc0lvSWx5TmFURmNqRDZKbTUwelhlNGFyTTRFakV2WXMxdGFPQmowM3JySUN3OGFoRElHR1UwRDYtX0Y3TjhmWjlUZFVHSXpYMl81N1Iycm9aNkx3QVVoa2lVM3BNS0x5OEpLbFU4Z3pYTUtzelhGZnpWMGRaQnVZM3F0aXlEWEE?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:14:59,786 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
-2026-11-28 16:15:00,116 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
-2026-11-28 16:15:00,226 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
-2026-11-28 16:15:00,226 [WARNING] __main__: Post failed, trying next candidate: A Historic Collaboration: Dior Sauvage Special Reserve Comes in a Baccarat Flacon of Mouth-Blown Crystal, in a Numbered Edition - Paris Select Book
-2026-11-28 16:15:00,226 [INFO] __main__: Picked for posting: Gucci Celebrates Its Legendary Collaboration With Mariah Carey In New York - New Wave Magazine
-2026-11-28 16:15:00,227 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
-2026-11-28 16:16:53,365 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
-2026-11-28 16:16:53,471 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMickFVX3lxTE9Db1VHQXlxNFlBU2ZRRDE4UnF3RmE3dnB6ck9jSG5JZHpnQVpEUVhvclAwcGNRSGtnV2RKOTVpcXZkRnpTV1NJc3dyNEhSNTVJMVdsdmxCWVNzQlBGVjhyZ3NDQW5pc0tCdGxEeXcwZ3FaQQ?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 16:16:53,545 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMickFVX3lxTE9Db1VHQXlxNFlBU2ZRRDE4UnF3RmE3dnB6ck9jSG5JZHpnQVpEUVhvclAwcGNRSGtnV2RKOTVpcXZkRnpTV1NJc3dyNEhSNTVJMVdsdmxCWVNzQlBGVjhyZ3NDQW5pc0tCdGxEeXcwZ3FaQQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 16:16:54,140 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
-2026-11-28 16:16:54,252 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
-2026-11-28 16:16:54,360 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
-2026-11-28 16:16:54,360 [WARNING] __main__: Post failed, trying next candidate: Gucci Celebrates Its Legendary Collaboration With Mariah Carey In New York - New Wave Magazine
-2026-11-28 16:16:54,360 [WARNING] __main__: All posting attempts failed this cycle
-2026-11-28 16:16:54,613 [INFO] __main__: Cycle done, exiting
+2026-11-28 22:30:34,234 [INFO] bot.sources: Fetched 274 articles from all sources
+2026-11-28 22:30:34,308 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VYUzVxdzRYWElkMk92RC1qamctM19uU0NnMFpxdWxpTVFyZEQ4UWRCRUhOOWY3UGUzY19FV0tEbHhhTW9ienRWZG5Zc2NfMVVFc2JDQVU5dkZkdHAwSVptMjllTzhwRXE1cUhVdGZsZmRPOEY4Q1F1aHFSQmQ3LUVkT2Vtc0VWa1J2Vw?oc=5 "HTTP/1.1 302 Found"
+2026-11-28 22:30:34,366 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VYUzVxdzRYWElkMk92RC1qamctM19uU0NnMFpxdWxpTVFyZEQ4UWRCRUhOOWY3UGUzY19FV0tEbHhhTW9ienRWZG5Zc2NfMVVFc2JDQVU5dkZkdHAwSVptMjllTzhwRXE1cUhVdGZsZmRPOEY4Q1F1aHFSQmQ3LUVkT2Vtc0VWa1J2Vw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-28 22:30:34,383 [INFO] __main__: Queued without images (text reserve): NVIDIA CEO Jensen Huang Returns in Dior Jacket Amid Humility Push - 조선일보
+2026-11-28 22:30:34,386 [INFO] __main__: Candidate queued: [Google News] NVIDIA CEO Jensen Huang Returns in Dior Jacket Amid Humility Push - 조선일보
+2026-11-28 22:30:34,452 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3U4NUVpbkxTV0ZCTFJJNV95eHpEZnpOMlpLdEpDTTdJTXJ3X3c5Z2luZ2hiQXFxTGtJVk4xSzN3YjZuV1IxSS15MDdLUlh4N3ZjVEJ1SWhHUFFvcEhEbE1YN1Bnc3k5c1ppWDg4VmdjNl83RzYtWGJseXNjM0FydkpPWlk0elMwX0hhb3NOekI1ME9VSjV5WjhFNTE5a1VfN2I4TFBkNmdYTndjcnRJS0ZaZ1BNSTF2c1lLRVpR?oc=5 "HTTP/1.1 302 Found"
+2026-11-28 22:30:34,528 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3U4NUVpbkxTV0ZCTFJJNV95eHpEZnpOMlpLdEpDTTdJTXJ3X3c5Z2luZ2hiQXFxTGtJVk4xSzN3YjZuV1IxSS15MDdLUlh4N3ZjVEJ1SWhHUFFvcEhEbE1YN1Bnc3k5c1ppWDg4VmdjNl83RzYtWGJseXNjM0FydkpPWlk0elMwX0hhb3NOekI1ME9VSjV5WjhFNTE5a1VfN2I4TFBkNmdYTndjcnRJS0ZaZ1BNSTF2c1lLRVpR?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-28 22:30:34,553 [INFO] __main__: Queued without images (text reserve): Dior in Dublin: inside the hype around Jonathan Anderson’s show - The Times
+2026-11-28 22:30:34,555 [INFO] __main__: Candidate queued: [Google News] Dior in Dublin: inside the hype around Jonathan Anderson’s show - The Times
+2026-11-28 22:30:34,605 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazNZZ1ZqcW9MSFZBNTI5OGlIcGV4bHM0ZFlDVjdqMmdwS254OHo5ekpQNnlkQ1E0bHI3M1RuMlVoTnJsdkpoQnVlOE1LRU5aR2FxeTFMQzloUExIMTkzY1kwVGxqVkNVRGlkQ1FLUzJLMEpfdDdIaTc4XzNLOEt5YzlQWEUtemtpRFNnMWpTeDllYXBFWGw2UHFhbXV1V0lRb2FDanhWank?oc=5 "HTTP/1.1 302 Found"
+2026-11-28 22:30:34,671 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazNZZ1ZqcW9MSFZBNTI5OGlIcGV4bHM0ZFlDVjdqMmdwS254OHo5ekpQNnlkQ1E0bHI3M1RuMlVoTnJsdkpoQnVlOE1LRU5aR2FxeTFMQzloUExIMTkzY1kwVGxqVkNVRGlkQ1FLUzJLMEpfdDdIaTc4XzNLOEt5YzlQWEUtemtpRFNnMWpTeDllYXBFWGw2UHFhbXV1V0lRb2FDanhWank?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-28 22:30:34,686 [INFO] __main__: Queued without images (text reserve): Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success - TheIndustry.beauty
+2026-11-28 22:30:34,688 [INFO] __main__: Candidate queued: [Google News] Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success - TheIndustry.beauty
+2026-11-28 22:30:34,701 [INFO] __main__: New candidates this cycle: 3
+2026-11-28 22:30:34,702 [INFO] __main__: Вне окна постинга (10:00–23:00 Europe/Moscow) — только собираем новости
+2026-11-28 22:30:34,704 [INFO] __main__: Cycle done, exiting
