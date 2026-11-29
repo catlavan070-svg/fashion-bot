@@ -1,54 +1,137 @@
-2026-11-28 22:29:44,296 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,320 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
-2026-11-28 22:29:44,321 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
-2026-11-28 22:29:44,322 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,324 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,464 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,473 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,488 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
-2026-11-28 22:29:44,490 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,493 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-11-28 22:29:44,593 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
+2026-11-29 16:10:12,430 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,443 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
+2026-11-29 16:10:12,444 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,457 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,459 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
+2026-11-29 16:10:12,504 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,507 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-11-29 16:10:12,540 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-11-28 22:29:44,595 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,620 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,802 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,990 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 22:29:44,992 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 22:29:45,086 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
-2026-11-28 22:29:45,124 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 22:29:49,181 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:29:54,184 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:29:59,182 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:30:04,185 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-11-28 22:30:04,185 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
+2026-11-29 16:10:12,542 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,550 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,572 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,575 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
+2026-11-29 16:10:12,668 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,822 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,857 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
+2026-11-29 16:10:12,907 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:10:13,028 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
+2026-11-29 16:10:13,042 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:10:17,333 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:22,340 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:27,335 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:32,334 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:37,333 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:42,365 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:42,365 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-11-29 16:10:47,359 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:47,360 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-11-29 16:10:52,353 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:52,353 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-11-29 16:10:57,352 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:10:57,352 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-11-29 16:11:02,357 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-11-29 16:11:02,358 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-11-28 22:30:09,183 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:30:14,248 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:30:14,248 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
+2026-11-29 16:11:02,358 [INFO] bot.sources: Fetched 274 articles from all sources
+2026-11-29 16:11:02,420 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:02,512 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:02,527 [INFO] __main__: Queued without images (text reserve): Louis Vuitton Said to Plan China Chief Change After Sales Plunge - Bloomberg
+2026-11-29 16:11:02,528 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton Said to Plan China Chief Change After Sales Plunge - Bloomberg
+2026-11-29 16:11:02,569 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmRLNXNyaWhtRHZJb21ZcWJKaXNCejFmX3FKN2FQbG8xWk5xS3VSMi1vSWVOeExYWFdiUEJibndqZm1kU1Njdl90WjdQRXFYc21WdlNYVUtBYWxRalVDSW1wbW8yWWd4M2l3TGpEZVk2WU5NSmhhRkJKSVk0TVBEZ3BEUmVVejVZdUlwSndlWERIejFCVHU5ZEgxbm9hU09sV1FZZ0s0SlFHV3oxeC15OXFzUlhBbzhEcFhYaktEb3N3c2k2YVduRmRn?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:02,657 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmRLNXNyaWhtRHZJb21ZcWJKaXNCejFmX3FKN2FQbG8xWk5xS3VSMi1vSWVOeExYWFdiUEJibndqZm1kU1Njdl90WjdQRXFYc21WdlNYVUtBYWxRalVDSW1wbW8yWWd4M2l3TGpEZVk2WU5NSmhhRkJKSVk0TVBEZ3BEUmVVejVZdUlwSndlWERIejFCVHU5ZEgxbm9hU09sV1FZZ0s0SlFHV3oxeC15OXFzUlhBbzhEcFhYaktEb3N3c2k2YVduRmRn?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:02,690 [INFO] __main__: Queued without images (text reserve): Louis Vuitton to replace China chief DiCicco amid steep sales slump - Bloomberg - Investing.com
+2026-11-29 16:11:02,691 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton to replace China chief DiCicco amid steep sales slump - Bloomberg - Investing.com
+2026-11-29 16:11:02,734 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHlBYUlyZ2FGM0g3T21QN1FDVnNLVTVtenFXbGFkX2xhT2ppUm1jZDJqZG1QbFhsQW5PNDk5dUk2eXo5VVlRWmFUb2NkUTFWUW0za1NfRGpHXzVzckR2YkNoMnlJQXA2VE5yZlo2Ym1iakhDY29WRmtrZFRzamk4dkM1UF9ZQ1locnRrSnZJQ01hd2wwbVZIVWFDQ1dBMTdpQ09IbHNfMA?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:02,790 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHlBYUlyZ2FGM0g3T21QN1FDVnNLVTVtenFXbGFkX2xhT2ppUm1jZDJqZG1QbFhsQW5PNDk5dUk2eXo5VVlRWmFUb2NkUTFWUW0za1NfRGpHXzVzckR2YkNoMnlJQXA2VE5yZlo2Ym1iakhDY29WRmtrZFRzamk4dkM1UF9ZQ1locnRrSnZJQ01hd2wwbVZIVWFDQ1dBMTdpQ09IbHNfMA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:02,815 [INFO] __main__: Queued without images (text reserve): Nicole Kidman’s Unforgettable Balenciaga Fashion Moments - Yahoo
+2026-11-29 16:11:02,816 [INFO] __main__: Candidate queued: [Google News] Nicole Kidman’s Unforgettable Balenciaga Fashion Moments - Yahoo
+2026-11-29 16:11:02,858 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmlfdlVQczA3WlB6bUZyczg3OGJmaHpCTWlIMG5kT29sRXY1TlNlbHNiVEtrUUlPNkpMcmJER1BBRW5ua1VxNEpfN01lb2tYR3VmNVJPNVBLRzQwbzRMQlFZNW1wMjlHcHRkZTY0M1VDRDQ2SjdLejgycUlxVmN2N1U2cHEtNlc4OWNGOVlqVlI4UQ?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:02,925 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmlfdlVQczA3WlB6bUZyczg3OGJmaHpCTWlIMG5kT29sRXY1TlNlbHNiVEtrUUlPNkpMcmJER1BBRW5ua1VxNEpfN01lb2tYR3VmNVJPNVBLRzQwbzRMQlFZNW1wMjlHcHRkZTY0M1VDRDQ2SjdLejgycUlxVmN2N1U2cHEtNlc4OWNGOVlqVlI4UQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:02,943 [INFO] __main__: Queued without images (text reserve): Louis Vuitton plans China CEO leadership change amid weaker sales, Bloomberg says - Traders Union
+2026-11-29 16:11:02,944 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton plans China CEO leadership change amid weaker sales, Bloomberg says - Traders Union
+2026-11-29 16:11:02,990 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlEtTzFwazlTWmNKS2xyRk5uWEI4WjZNLU81TDdidVR0OHoyUlBxT0FOb0QwQ2pMbHVBc3cyQzhsY1dsT0FpQWx3YWQxeHpmYkxfcFFpN05uQ1dfY0dXSktjLTVtWkZCSG83VVVKWDZpdGRBM0c5Y0xFSTlCMTNuOGEwZXVxbTExWXFmSEZ0MjVzMFFjTFVmUzZ5TQ?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:03,052 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlEtTzFwazlTWmNKS2xyRk5uWEI4WjZNLU81TDdidVR0OHoyUlBxT0FOb0QwQ2pMbHVBc3cyQzhsY1dsT0FpQWx3YWQxeHpmYkxfcFFpN05uQ1dfY0dXSktjLTVtWkZCSG83VVVKWDZpdGRBM0c5Y0xFSTlCMTNuOGEwZXVxbTExWXFmSEZ0MjVzMFFjTFVmUzZ5TQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:03,073 [INFO] __main__: Queued without images (text reserve): From Derry to Dior: Who is Jonathan Anderson? - RTE.ie
+2026-11-29 16:11:03,074 [INFO] __main__: Candidate queued: [Google News] From Derry to Dior: Who is Jonathan Anderson? - RTE.ie
+2026-11-29 16:11:03,124 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMibkFVX3lxTE9TeFozWjBHYW00Y2JxLUJxWWhkRWV4dzFKTmNob2dYMXg5WTd1VHVqZmROTE50S2Q5eHpFaE8zN1l2MFNMV2c1MHpnTGxKc2FHbWVodkFZY205aTdBMFdFcC1QWWd4aDdEWjh6NUZB?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:03,185 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMibkFVX3lxTE9TeFozWjBHYW00Y2JxLUJxWWhkRWV4dzFKTmNob2dYMXg5WTd1VHVqZmROTE50S2Q5eHpFaE8zN1l2MFNMV2c1MHpnTGxKc2FHbWVodkFZY205aTdBMFdFcC1QWWd4aDdEWjh6NUZB?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:03,203 [INFO] __main__: Queued without images (text reserve): TV5 Pet of the Day: Meet Prada! - WNEM
+2026-11-29 16:11:03,204 [INFO] __main__: Candidate queued: [Google News] TV5 Pet of the Day: Meet Prada! - WNEM
+2026-11-29 16:11:03,250 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9kQUphQS1iSTJmcEhxOXNldWRtLVBRQWFmX1ZKelUyRUd4ei1BVXJqM3M4UVFBQy1tY2x3WU1sblFJdHdCWjU0ZXhvRHdqb2JURzlKeUJFeXVvWjh4SFQzdHlHSm42WW5fT29ka0FYd1J0eWZTNzF2bURSU1dOdA?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:03,334 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMigAFBVV95cUxPaV9kQUphQS1iSTJmcEhxOXNldWRtLVBRQWFmX1ZKelUyRUd4ei1BVXJqM3M4UVFBQy1tY2x3WU1sblFJdHdCWjU0ZXhvRHdqb2JURzlKeUJFeXVvWjh4SFQzdHlHSm42WW5fT29ka0FYd1J0eWZTNzF2bURSU1dOdA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:03,349 [INFO] __main__: Queued without images (text reserve): Raf Simons and adidas Reunite for a New Stan Smith in 2027 - House of Heat°
+2026-11-29 16:11:03,350 [INFO] __main__: Candidate queued: [Google News] Raf Simons and adidas Reunite for a New Stan Smith in 2027 - House of Heat°
+2026-11-29 16:11:03,438 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tY1Z0VHUzOFhwTmNhX3V6ZnhIMzhFUURnQzllVTlEY1ZMUXB0QmRNMVBDanBnNGhwR0J6Y0xMek12Nks0MUUtN0Jpdkd2SGVCNTVvMQ?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:03,516 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tY1Z0VHUzOFhwTmNhX3V6ZnhIMzhFUURnQzllVTlEY1ZMUXB0QmRNMVBDanBnNGhwR0J6Y0xMek12Nks0MUUtN0Jpdkd2SGVCNTVvMQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:03,531 [INFO] __main__: Queued without images (text reserve): Chrome Hearts CH Cross Sheer Mesh Tube Top "Brown" - SNKRDUNK
+2026-11-29 16:11:03,532 [INFO] __main__: Candidate queued: [Google News] Chrome Hearts CH Cross Sheer Mesh Tube Top "Brown" - SNKRDUNK
+2026-11-29 16:11:04,048 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ySUUxNHQ0VXItbWUwWTJUTmJTbE9xdkFyUDJGdWlqSlE3RHFBdDZRcTh1Zy0zOWFrUFkzOWZ0MXNpT0k2MGg0NjNfcC02eUx1VFdQeQ?oc=5 "HTTP/1.1 429 Too Many Requests"
+2026-11-29 16:11:04,049 [WARNING] bot.images: Failed to fetch page for images (https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ySUUxNHQ0VXItbWUwWTJUTmJTbE9xdkFyUDJGdWlqSlE3RHFBdDZRcTh1Zy0zOWFrUFkzOWZ0MXNpT0k2MGg0NjNfcC02eUx1VFdQeQ?oc=5): HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ySUUxNHQ0VXItbWUwWTJUTmJTbE9xdkFyUDJGdWlqSlE3RHFBdDZRcTh1Zy0zOWFrUFkzOWZ0MXNpT0k2MGg0NjNfcC02eUx1VFdQeQ?oc=5'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 22:30:19,215 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:30:19,216 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 22:30:24,229 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:30:24,229 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 22:30:34,234 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-11-28 22:30:34,234 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-11-28 22:30:34,234 [INFO] bot.sources: Fetched 274 articles from all sources
-2026-11-28 22:30:34,308 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VYUzVxdzRYWElkMk92RC1qamctM19uU0NnMFpxdWxpTVFyZEQ4UWRCRUhOOWY3UGUzY19FV0tEbHhhTW9ienRWZG5Zc2NfMVVFc2JDQVU5dkZkdHAwSVptMjllTzhwRXE1cUhVdGZsZmRPOEY4Q1F1aHFSQmQ3LUVkT2Vtc0VWa1J2Vw?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 22:30:34,366 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VYUzVxdzRYWElkMk92RC1qamctM19uU0NnMFpxdWxpTVFyZEQ4UWRCRUhOOWY3UGUzY19FV0tEbHhhTW9ienRWZG5Zc2NfMVVFc2JDQVU5dkZkdHAwSVptMjllTzhwRXE1cUhVdGZsZmRPOEY4Q1F1aHFSQmQ3LUVkT2Vtc0VWa1J2Vw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 22:30:34,383 [INFO] __main__: Queued without images (text reserve): NVIDIA CEO Jensen Huang Returns in Dior Jacket Amid Humility Push - 조선일보
-2026-11-28 22:30:34,386 [INFO] __main__: Candidate queued: [Google News] NVIDIA CEO Jensen Huang Returns in Dior Jacket Amid Humility Push - 조선일보
-2026-11-28 22:30:34,452 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3U4NUVpbkxTV0ZCTFJJNV95eHpEZnpOMlpLdEpDTTdJTXJ3X3c5Z2luZ2hiQXFxTGtJVk4xSzN3YjZuV1IxSS15MDdLUlh4N3ZjVEJ1SWhHUFFvcEhEbE1YN1Bnc3k5c1ppWDg4VmdjNl83RzYtWGJseXNjM0FydkpPWlk0elMwX0hhb3NOekI1ME9VSjV5WjhFNTE5a1VfN2I4TFBkNmdYTndjcnRJS0ZaZ1BNSTF2c1lLRVpR?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 22:30:34,528 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3U4NUVpbkxTV0ZCTFJJNV95eHpEZnpOMlpLdEpDTTdJTXJ3X3c5Z2luZ2hiQXFxTGtJVk4xSzN3YjZuV1IxSS15MDdLUlh4N3ZjVEJ1SWhHUFFvcEhEbE1YN1Bnc3k5c1ppWDg4VmdjNl83RzYtWGJseXNjM0FydkpPWlk0elMwX0hhb3NOekI1ME9VSjV5WjhFNTE5a1VfN2I4TFBkNmdYTndjcnRJS0ZaZ1BNSTF2c1lLRVpR?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 22:30:34,553 [INFO] __main__: Queued without images (text reserve): Dior in Dublin: inside the hype around Jonathan Anderson’s show - The Times
-2026-11-28 22:30:34,555 [INFO] __main__: Candidate queued: [Google News] Dior in Dublin: inside the hype around Jonathan Anderson’s show - The Times
-2026-11-28 22:30:34,605 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazNZZ1ZqcW9MSFZBNTI5OGlIcGV4bHM0ZFlDVjdqMmdwS254OHo5ekpQNnlkQ1E0bHI3M1RuMlVoTnJsdkpoQnVlOE1LRU5aR2FxeTFMQzloUExIMTkzY1kwVGxqVkNVRGlkQ1FLUzJLMEpfdDdIaTc4XzNLOEt5YzlQWEUtemtpRFNnMWpTeDllYXBFWGw2UHFhbXV1V0lRb2FDanhWank?oc=5 "HTTP/1.1 302 Found"
-2026-11-28 22:30:34,671 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazNZZ1ZqcW9MSFZBNTI5OGlIcGV4bHM0ZFlDVjdqMmdwS254OHo5ekpQNnlkQ1E0bHI3M1RuMlVoTnJsdkpoQnVlOE1LRU5aR2FxeTFMQzloUExIMTkzY1kwVGxqVkNVRGlkQ1FLUzJLMEpfdDdIaTc4XzNLOEt5YzlQWEUtemtpRFNnMWpTeDllYXBFWGw2UHFhbXV1V0lRb2FDanhWank?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-11-28 22:30:34,686 [INFO] __main__: Queued without images (text reserve): Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success - TheIndustry.beauty
-2026-11-28 22:30:34,688 [INFO] __main__: Candidate queued: [Google News] Prada Beauty brings 'Prada Piano' pop-up to King’s Cross following Paris success - TheIndustry.beauty
-2026-11-28 22:30:34,701 [INFO] __main__: New candidates this cycle: 3
-2026-11-28 22:30:34,702 [INFO] __main__: Вне окна постинга (10:00–23:00 Europe/Moscow) — только собираем новости
-2026-11-28 22:30:34,704 [INFO] __main__: Cycle done, exiting
+2026-11-29 16:11:04,049 [INFO] __main__: Queued without images (text reserve): Chrome Hearts T-Bar Logo Pullover Hoodie "Black" - SNKRDUNK
+2026-11-29 16:11:04,050 [INFO] __main__: Candidate queued: [Google News] Chrome Hearts T-Bar Logo Pullover Hoodie "Black" - SNKRDUNK
+2026-11-29 16:11:04,054 [INFO] __main__: New candidates this cycle: 9
+2026-11-29 16:11:04,056 [INFO] __main__: Голод: беру текстовый пост из резерва без фото
+2026-11-29 16:11:04,056 [INFO] __main__: Picked for posting: Chrome Hearts T-Bar Logo Pullover Hoodie "Black" - SNKRDUNK
+2026-11-29 16:11:04,077 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:11:07,855 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-29 16:11:07,856 [WARNING] bot.rewriter: Gemini (gemini-3.8-flash) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-11-29 16:11:27,874 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:11:29,483 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-29 16:11:29,484 [WARNING] bot.rewriter: Gemini (gemini-3.8-flash) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-11-29 16:11:29,484 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:11:29,539 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-11-29 16:11:29,539 [WARNING] bot.rewriter: Gemini (gemini-2.5-flash) failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the In
+2026-11-29 16:11:29,540 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:11:29,592 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-flash-latest:generateContent "HTTP/1.1 404 Not Found"
+2026-11-29 16:11:29,593 [WARNING] bot.rewriter: Gemini (gemini-flash-latest) failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 's
+2026-11-29 16:11:29,593 [WARNING] bot.rewriter: Gemini не справился — пробую запасную нейросеть Groq
+2026-11-29 16:11:29,652 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-11-29 16:11:29,653 [WARNING] bot.rewriter: Groq (meta-llama/llama-4-maverick-17b-128e-instruct) attempt 1 failed: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-11-29 16:11:29,706 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-11-29 16:11:29,707 [WARNING] bot.rewriter: Groq (meta-llama/llama-4-scout-17b-16e-instruct) attempt 1 failed: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-11-29 16:11:30,931 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 16:11:30,931 [INFO] bot.rewriter: Пост сгенерирован запасной нейросетью Groq (openai/gpt-oss-120b)
+2026-11-29 16:11:30,974 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ySUUxNHQ0VXItbWUwWTJUTmJTbE9xdkFyUDJGdWlqSlE3RHFBdDZRcTh1Zy0zOWFrUFkzOWZ0MXNpT0k2MGg0NjNfcC02eUx1VFdQeQ?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:11:31,055 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ySUUxNHQ0VXItbWUwWTJUTmJTbE9xdkFyUDJGdWlqSlE3RHFBdDZRcTh1Zy0zOWFrUFkzOWZ0MXNpT0k2MGg0NjNfcC02eUx1VFdQeQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:11:36,157 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
+2026-11-29 16:11:36,406 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
+2026-11-29 16:11:36,487 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
+2026-11-29 16:11:36,487 [WARNING] __main__: Post failed, trying next candidate: Chrome Hearts T-Bar Logo Pullover Hoodie "Black" - SNKRDUNK
+2026-11-29 16:11:36,487 [INFO] __main__: Picked for posting: Chrome Hearts CH Cross Sheer Mesh Tube Top "Brown" - SNKRDUNK
+2026-11-29 16:11:36,488 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:11:38,869 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-29 16:11:38,870 [WARNING] bot.rewriter: Gemini (gemini-3.8-flash) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-11-29 16:11:58,880 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:12:02,673 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-29 16:12:02,675 [WARNING] bot.rewriter: Gemini (gemini-3.8-flash) failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-11-29 16:12:02,675 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:12:02,734 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-2.5-flash:generateContent "HTTP/1.1 404 Not Found"
+2026-11-29 16:12:02,735 [WARNING] bot.rewriter: Gemini (gemini-2.5-flash) failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the In
+2026-11-29 16:12:02,735 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-11-29 16:12:02,791 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-flash-latest:generateContent "HTTP/1.1 404 Not Found"
+2026-11-29 16:12:02,792 [WARNING] bot.rewriter: Gemini (gemini-flash-latest) failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 's
+2026-11-29 16:12:02,792 [WARNING] bot.rewriter: Gemini не справился — пробую запасную нейросеть Groq
+2026-11-29 16:12:02,844 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-11-29 16:12:02,844 [WARNING] bot.rewriter: Groq (meta-llama/llama-4-maverick-17b-128e-instruct) attempt 1 failed: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-11-29 16:12:02,893 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-11-29 16:12:02,893 [WARNING] bot.rewriter: Groq (meta-llama/llama-4-scout-17b-16e-instruct) attempt 1 failed: Client error '404 Not Found' for url 'https://api.groq.com/openai/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-11-29 16:12:04,414 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 16:12:04,414 [INFO] bot.rewriter: Пост сгенерирован запасной нейросетью Groq (openai/gpt-oss-120b)
+2026-11-29 16:12:04,485 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tY1Z0VHUzOFhwTmNhX3V6ZnhIMzhFUURnQzllVTlEY1ZMUXB0QmRNMVBDanBnNGhwR0J6Y0xMek12Nks0MUUtN0Jpdkd2SGVCNTVvMQ?oc=5 "HTTP/1.1 302 Found"
+2026-11-29 16:12:04,558 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tY1Z0VHUzOFhwTmNhX3V6ZnhIMzhFUURnQzllVTlEY1ZMUXB0QmRNMVBDanBnNGhwR0J6Y0xMek12Nks0MUUtN0Jpdkd2SGVCNTVvMQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-11-29 16:12:04,984 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
+2026-11-29 16:12:05,075 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
+2026-11-29 16:12:05,157 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
+2026-11-29 16:12:05,157 [WARNING] __main__: Post failed, trying next candidate: Chrome Hearts CH Cross Sheer Mesh Tube Top "Brown" - SNKRDUNK
+2026-11-29 16:12:05,157 [WARNING] __main__: All posting attempts failed this cycle
+2026-11-29 16:12:05,409 [INFO] __main__: Cycle done, exiting
