@@ -1,51 +1,113 @@
-2026-12-26 00:13:11,720 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
-2026-12-26 00:13:11,747 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
-2026-12-26 00:13:11,750 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
-2026-12-26 00:13:11,853 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
-2026-12-26 00:13:11,854 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
-2026-12-26 00:13:11,877 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
-2026-12-26 00:13:11,883 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
-2026-12-26 00:13:11,898 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
-2026-12-26 00:13:11,904 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,149 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-12-26 00:13:12,150 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,150 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,151 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,241 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
+2026-12-26 18:52:53,309 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,335 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,405 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
+2026-12-26 18:52:53,417 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,442 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
+2026-12-26 18:52:53,446 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
+2026-12-26 18:52:53,453 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,470 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,516 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,517 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,519 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,589 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-12-26 18:52:53,591 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-12-26 00:13:12,312 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,313 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,412 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-26 00:13:12,414 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
-2026-12-26 00:13:16,707 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:21,709 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:26,708 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:31,708 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:36,709 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:41,828 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:41,829 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-26 00:13:46,791 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:46,791 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-26 00:13:51,788 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:51,788 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-26 00:13:56,792 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-26 00:13:56,793 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-26 00:14:01,791 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-12-26 00:14:01,791 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
+2026-12-26 18:52:53,854 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,912 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,913 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 18:52:53,944 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:52:54,259 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
+2026-12-26 18:52:58,335 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:03,339 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-12-26 18:53:03,340 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-12-26 00:14:01,791 [INFO] bot.sources: Fetched 269 articles from all sources
-2026-12-26 00:14:01,877 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNOaHVRckw0YnhUUFFDUTAwS0tMRDAtZG5qZ2Z6QTM1aEtCamhqMnJFV0dpTnA1dFBDVll1SnRNRHM0aGJmU3ZyQzl2Q21vNFBOVW9EekM1eC01c21iVEd6c0YzcERQU2RnMEFSUTQwcWwzZVkzRXRYT0JWbnhSRjJMSEJWS0liNkdYMV9B?oc=5 "HTTP/1.1 302 Found"
-2026-12-26 00:14:01,935 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNOaHVRckw0YnhUUFFDUTAwS0tMRDAtZG5qZ2Z6QTM1aEtCamhqMnJFV0dpTnA1dFBDVll1SnRNRHM0aGJmU3ZyQzl2Q21vNFBOVW9EekM1eC01c21iVEd6c0YzcERQU2RnMEFSUTQwcWwzZVkzRXRYT0JWbnhSRjJMSEJWS0liNkdYMV9B?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-26 00:14:01,947 [INFO] __main__: Queued without images (text reserve): Louis Vuitton Adds Women’s Accessories to Its Keith Haring Collection - Oui Speak Fashion
-2026-12-26 00:14:01,949 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton Adds Women’s Accessories to Its Keith Haring Collection - Oui Speak Fashion
-2026-12-26 00:14:02,021 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTFBTSWJkc0pGcTJqalBxZlMtX01sdmtDckdjQWNxYWJoeWFCTzFXRXphMWdsYkNOdHVaX0ZuMUM1QTNZdl9kWEhydjg3WTdFRUZRNnVHYmI4RkZyVGJCUVMzYXhTOVc3bmlhcHlyMzVrcjZYUUhMeTdZ?oc=5 "HTTP/1.1 302 Found"
-2026-12-26 00:14:02,086 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTFBTSWJkc0pGcTJqalBxZlMtX01sdmtDckdjQWNxYWJoeWFCTzFXRXphMWdsYkNOdHVaX0ZuMUM1QTNZdl9kWEhydjg3WTdFRUZRNnVHYmI4RkZyVGJCUVMzYXhTOVc3bmlhcHlyMzVrcjZYUUhMeTdZ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-26 00:14:02,096 [INFO] __main__: Queued without images (text reserve): This Week in Retail: Frasers Raises Burberry Exposure, H&M to Close Singapore Store, Pal Zileri Enters Oceania, SHEIN India Faces Music Order, Unilever Ventures Backs Mainrōse - RETAILBOSS | Substack
-2026-12-26 00:14:02,098 [INFO] __main__: Candidate queued: [Google News] This Week in Retail: Frasers Raises Burberry Exposure, H&M to Close Singapore Store, Pal Zileri Enters Oceania, SHEIN India Faces Music Order, Unilever Ventures Backs Mainrōse - RETAILBOSS | Substack
-2026-12-26 00:14:02,110 [INFO] __main__: New candidates this cycle: 2
-2026-12-26 00:14:02,111 [INFO] __main__: Вне окна постинга (10:00–23:00 Europe/Moscow) — только собираем новости
-2026-12-26 00:14:02,114 [INFO] __main__: Cycle done, exiting
+2026-12-26 18:53:08,337 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:13,338 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:18,338 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:23,535 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:23,535 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-26 18:53:33,423 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:33,423 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-26 18:53:38,407 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:38,407 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-26 18:53:43,406 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 18:53:43,407 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-26 18:53:43,407 [INFO] bot.sources: Fetched 270 articles from all sources
+2026-12-26 18:53:43,420 [INFO] __main__: Candidate queued: [Vogue] Atelier Versace Fall 1995 Couture
+2026-12-26 18:53:43,534 [INFO] httpx: HTTP Request: GET https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/ "HTTP/1.1 200 OK"
+2026-12-26 18:53:43,552 [INFO] __main__: Queued without images (text reserve): Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’ Days
+2026-12-26 18:53:43,554 [INFO] __main__: Candidate queued: [WWD] Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’ Days
+2026-12-26 18:53:43,652 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVFNOTkJFeFFGdWdmVDlwN09VeUx5dFFPc3BjX0FSVkJMWGhEZS1qRmxfbjB0Yy1DZFBLRVNjbFJnRmFxeVB4VFhMWmZrX0JHWUtGTzA2ZC1oVUdNY01TOVgyOTRxN3gxWGtDZQ?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:43,720 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVFNOTkJFeFFGdWdmVDlwN09VeUx5dFFPc3BjX0FSVkJMWGhEZS1qRmxfbjB0Yy1DZFBLRVNjbFJnRmFxeVB4VFhMWmZrX0JHWUtGTzA2ZC1oVUdNY01TOVgyOTRxN3gxWGtDZQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:43,732 [INFO] __main__: Queued without images (text reserve): Dior's Addict Lip Maximizer Tint-in-Gloss Leaves Behind A Fruit-Stained Hue - Coveteur
+2026-12-26 18:53:43,734 [INFO] __main__: Candidate queued: [Google News] Dior's Addict Lip Maximizer Tint-in-Gloss Leaves Behind A Fruit-Stained Hue - Coveteur
+2026-12-26 18:53:43,821 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiekFVX3lxTFBkMUlWOFFrcVpsX0otWkhLMnAwMHdDMkNVT0lNaHY4bVVQNUZVV2ZJSkxUanRnV1NVSmhoWDVOcTc4UVNBazJuYm5ZZEl1R05EbV81UzQybHFqVzFtVXJRR3VlVTRSWlFxNWdrY1Fwdzd6Z2JPdjM2M3Jn?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:43,894 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiekFVX3lxTFBkMUlWOFFrcVpsX0otWkhLMnAwMHdDMkNVT0lNaHY4bVVQNUZVV2ZJSkxUanRnV1NVSmhoWDVOcTc4UVNBazJuYm5ZZEl1R05EbV81UzQybHFqVzFtVXJRR3VlVTRSWlFxNWdrY1Fwdzd6Z2JPdjM2M3Jn?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:43,907 [INFO] __main__: Queued without images (text reserve): The Suitcase by Bruno Aveillan: Louis Vuitton Alzer Journey - Haute Living
+2026-12-26 18:53:43,909 [INFO] __main__: Candidate queued: [Google News] The Suitcase by Bruno Aveillan: Louis Vuitton Alzer Journey - Haute Living
+2026-12-26 18:53:43,993 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0lNVy1lSVdyaTBDWm93M2RYNmpTM0JZQnFSTUNJZ3Z2ZmdyYUU3dlp2TlU1NW1Oei1mRm5RTmQ2NnJMdnV0MVMxV2NxWlFmdWZKZ3loMllscVExemhLR08wdjlPSEszVFhTdnpiMEEwSmVMOHBPWmljSS1lUGJDMWJrdmZMSVRIOENyalM0eE0xdw?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:44,056 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0lNVy1lSVdyaTBDWm93M2RYNmpTM0JZQnFSTUNJZ3Z2ZmdyYUU3dlp2TlU1NW1Oei1mRm5RTmQ2NnJMdnV0MVMxV2NxWlFmdWZKZ3loMllscVExemhLR08wdjlPSEszVFhTdnpiMEEwSmVMOHBPWmljSS1lUGJDMWJrdmZMSVRIOENyalM0eE0xdw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:44,069 [INFO] __main__: Queued without images (text reserve): I've Tested Over $1000 of Dior Makeup—If I Could Buy Only One Product, It Would Be This - Who What Wear
+2026-12-26 18:53:44,070 [INFO] __main__: Candidate queued: [Google News] I've Tested Over $1000 of Dior Makeup—If I Could Buy Only One Product, It Would Be This - Who What Wear
+2026-12-26 18:53:44,169 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2J0VkFjR0RXd0hteXk2dURiTXUxQW5IUWVVTFlMX0Q0SkR1WVBZT0ZSd2drYWVZYTNaNkg0MS1wYmpxOWU2d0kya21HeTBfRnNJM3RyQ09fbExaTUZObFU2b1REREU0RXpzOHFvZzRPNXBWeGVHMmxjMFI3U3I0cTkwZENJWk90R0xhcUp1ekZNTUhRNzVTdU4xX2hNaE1xQUxUTmRjd3lwUTYtNHhjaDNSUmJaaEpCUXhUczFzX2VjclhhMTVxSU03TUdGRERG?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:44,250 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2J0VkFjR0RXd0hteXk2dURiTXUxQW5IUWVVTFlMX0Q0SkR1WVBZT0ZSd2drYWVZYTNaNkg0MS1wYmpxOWU2d0kya21HeTBfRnNJM3RyQ09fbExaTUZObFU2b1REREU0RXpzOHFvZzRPNXBWeGVHMmxjMFI3U3I0cTkwZENJWk90R0xhcUp1ekZNTUhRNzVTdU4xX2hNaE1xQUxUTmRjd3lwUTYtNHhjaDNSUmJaaEpCUXhUczFzX2VjclhhMTVxSU03TUdGRERG?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:44,264 [INFO] __main__: Queued without images (text reserve): Gucci Is Making Formula 1 History in 2027, and Alpine Just Revealed When Fans Will Get Their First Look - Men's Journal
+2026-12-26 18:53:44,266 [INFO] __main__: Candidate queued: [Google News] Gucci Is Making Formula 1 History in 2027, and Alpine Just Revealed When Fans Will Get Their First Look - Men's Journal
+2026-12-26 18:53:44,359 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVmeEJCcVg0ZDhGX3RQUUUySFk2YjgyUHNNMG5Fcm9laHdZVXVtTFc5cTBlVTNLcHNicFpUeXVNS3EzWGdDWExLOUhJNk5rNWMtZjBXczA1OHV1QmV3MjNkdUZNcXRZTVY3V1lHSkwxWnZaN08wbEI3R01rOFRTd2RyeDNQWGRYcFhHLW1Faw?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:44,442 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVmeEJCcVg0ZDhGX3RQUUUySFk2YjgyUHNNMG5Fcm9laHdZVXVtTFc5cTBlVTNLcHNicFpUeXVNS3EzWGdDWExLOUhJNk5rNWMtZjBXczA1OHV1QmV3MjNkdUZNcXRZTVY3V1lHSkwxWnZaN08wbEI3R01rOFRTd2RyeDNQWGRYcFhHLW1Faw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:44,454 [INFO] __main__: Queued without images (text reserve): Louis Vuitton’s watchmaking ambition: Matthieu Hegi on why emotional design still matters in the smartphone age - Monocle
+2026-12-26 18:53:44,456 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton’s watchmaking ambition: Matthieu Hegi on why emotional design still matters in the smartphone age - Monocle
+2026-12-26 18:53:44,552 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkJ4ZDRYNE1XeHgyQ0ZzQno0bGY2ZEJueDBYVXpsQndHX0pBbHZ1NDV0Q0tkQnk3azMtbktkejZOczQ4Q3Z5VkZwYS1sWUFSSmFjLVg1VmhhQW9PZFpDN2J5dWxiRzg5cmpPYlF6b2VLRzI3MXRTLW1IVGV4anU0S1VMeHhNb2NaRFdF?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:44,636 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkJ4ZDRYNE1XeHgyQ0ZzQno0bGY2ZEJueDBYVXpsQndHX0pBbHZ1NDV0Q0tkQnk3azMtbktkejZOczQ4Q3Z5VkZwYS1sWUFSSmFjLVg1VmhhQW9PZFpDN2J5dWxiRzg5cmpPYlF6b2VLRzI3MXRTLW1IVGV4anU0S1VMeHhNb2NaRFdF?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:44,660 [INFO] __main__: Queued without images (text reserve): Alpine sets February 17 for Gucci-era F1 launch - Grandprix.com
+2026-12-26 18:53:44,662 [INFO] __main__: Candidate queued: [Google News] Alpine sets February 17 for Gucci-era F1 launch - Grandprix.com
+2026-12-26 18:53:44,760 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVB0R2toRGhFbmtGWDJGQkJwWFZVUmJyVFo2Q19FQ2NYamdHMVdFZEdJcTdOT3UySENGZm9pQTUtTGZyMlhjclhXLUZGWkJmb3d2Ymh0R095LXNCdTRreDdMNTBGVWxCOFV6MGcxekNpeEtKWldEQXdjbl9NWmlLR1hESFJfVUFfdWdOMTdkSHM2amtqdE1qcUlMQjlNRENmYVVHMGpUQUpmQU51RERhN2F3?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:44,834 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMisgFBVV95cUxOLVB0R2toRGhFbmtGWDJGQkJwWFZVUmJyVFo2Q19FQ2NYamdHMVdFZEdJcTdOT3UySENGZm9pQTUtTGZyMlhjclhXLUZGWkJmb3d2Ymh0R095LXNCdTRreDdMNTBGVWxCOFV6MGcxekNpeEtKWldEQXdjbl9NWmlLR1hESFJfVUFfdWdOMTdkSHM2amtqdE1qcUlMQjlNRENmYVVHMGpUQUpmQU51RERhN2F3?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:44,884 [INFO] __main__: Queued without images (text reserve): Rihanna Gives Leather Micro Shorts a Gucci Twist for A$AP Rocky’s Party - Yahoo
+2026-12-26 18:53:44,886 [INFO] __main__: Candidate queued: [Google News] Rihanna Gives Leather Micro Shorts a Gucci Twist for A$AP Rocky’s Party - Yahoo
+2026-12-26 18:53:44,976 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMizAFBVV95cUxNOWlIQk5uUzBkb0Y0bmRabjZGS0tiS0sxaC02Z1A5YVRKVDN2WjRoV01rNFBPYWwwcFM1bExPa2ViR0ZGRnlrS3k5Snhkc2tza1I0SDZGbU5aZkJtM2JtQWptc0t2WGxlNERzU1N3YUloakdFcENiYkdFYXhlWGZ6dUxEQWhVZjFYSGc3VG9xUFZGNmtVRVoxbVZ3VEFhWG5QMVRLemJqdTg0SXctTFpSQlBRU0JBTjg0Wk1tU0s3VzdrZ2p3UVBDZWRNYkI?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:45,060 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMizAFBVV95cUxNOWlIQk5uUzBkb0Y0bmRabjZGS0tiS0sxaC02Z1A5YVRKVDN2WjRoV01rNFBPYWwwcFM1bExPa2ViR0ZGRnlrS3k5Snhkc2tza1I0SDZGbU5aZkJtM2JtQWptc0t2WGxlNERzU1N3YUloakdFcENiYkdFYXhlWGZ6dUxEQWhVZjFYSGc3VG9xUFZGNmtVRVoxbVZ3VEFhWG5QMVRLemJqdTg0SXctTFpSQlBRU0JBTjg0Wk1tU0s3VzdrZ2p3UVBDZWRNYkI?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:45,078 [INFO] __main__: Queued without images (text reserve): Prada Explores Unexpected Gemstone Pairings in Its Latest Fine Jewellery Collection - A&E Magazine
+2026-12-26 18:53:45,080 [INFO] __main__: Candidate queued: [Google News] Prada Explores Unexpected Gemstone Pairings in Its Latest Fine Jewellery Collection - A&E Magazine
+2026-12-26 18:53:45,177 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:45,268 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:45,283 [INFO] __main__: Queued without images (text reserve): Supreme's Luxury Fashion Collaborations, Ranked - Yahoo
+2026-12-26 18:53:45,285 [INFO] __main__: Candidate queued: [Google News] Supreme's Luxury Fashion Collaborations, Ranked - Yahoo
+2026-12-26 18:53:45,375 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:45,446 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:45,460 [INFO] __main__: Queued without images (text reserve): Atelier Versace Fall 1995 Couture Collection - Vogue
+2026-12-26 18:53:45,461 [INFO] __main__: Candidate queued: [Google News] Atelier Versace Fall 1995 Couture Collection - Vogue
+2026-12-26 18:53:45,568 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifkFVX3lxTE5kVVpkTkl4X3RhS3JmOTV3bU9VbGJiSVdDZDZCcWU3LTUwdkhPMjEwYmJoQURZQk9icXVkQmdKX21PRnhEMzlzR290cDhobTJZRmpRYjNLdHpUSWVPeU9uSDJhNm9Lc0R5QjZUS193cENOQzZWN1lxRWV1SFRJQQ?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:45,680 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifkFVX3lxTE5kVVpkTkl4X3RhS3JmOTV3bU9VbGJiSVdDZDZCcWU3LTUwdkhPMjEwYmJoQURZQk9icXVkQmdKX21PRnhEMzlzR290cDhobTJZRmpRYjNLdHpUSWVPeU9uSDJhNm9Lc0R5QjZUS193cENOQzZWN1lxRWV1SFRJQQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:45,791 [INFO] __main__: Queued without images (text reserve): Burberry Celebrates 170 Years with “Ever Forward: The Archive on Stage” in Shanghai - whitewall.art
+2026-12-26 18:53:45,793 [INFO] __main__: Candidate queued: [Google News] Burberry Celebrates 170 Years with “Ever Forward: The Archive on Stage” in Shanghai - whitewall.art
+2026-12-26 18:53:45,883 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpSDc3Wlo0ZlJkSk10SXpKdzkwYkZlbThqMWtsRG9aRm5nclB6ZkplbkRDdTdNX1h5MzJSNWdsTUxJUzNUOXpzNzJISThHU1k1WVlIZA?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:53:46,036 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpSDc3Wlo0ZlJkSk10SXpKdzkwYkZlbThqMWtsRG9aRm5nclB6ZkplbkRDdTdNX1h5MzJSNWdsTUxJUzNUOXpzNzJISThHU1k1WVlIZA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:53:46,065 [INFO] __main__: Queued without images (text reserve): Maison Margiela Wool-Blend Jersey Zip Jacket "Silver" - SNKRDUNK
+2026-12-26 18:53:46,067 [INFO] __main__: Candidate queued: [Google News] Maison Margiela Wool-Blend Jersey Zip Jacket "Silver" - SNKRDUNK
+2026-12-26 18:53:46,077 [INFO] __main__: New candidates this cycle: 14
+2026-12-26 18:53:46,079 [INFO] __main__: Голод: беру текстовый пост из резерва без фото
+2026-12-26 18:53:46,080 [INFO] __main__: Picked for posting: Supreme's Luxury Fashion Collaborations, Ranked - Yahoo
+2026-12-26 18:53:46,112 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-26 18:56:31,263 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-26 18:56:31,359 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:56:31,445 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWTFDbGJmZGYtWVJIcUMyTkdpNlFsMDV5dU8zc2FDTXJMNTlGajQyaFJfYlVPUkFXa3REdGRLdHk4VUxPNlQxWDVmcldUTGVtWGJPZDNRNVFsRWRIVWlkUTRZVGgwRHhoQ1N6bHpsQ2xLSVFzUkNtVlZzcHNiZGEzQ1lQRFBRWHNaQ2FOb01tOWdKdW01NV9odl8yRUQwSmNTaHBoMktnRXZnaHViYnpFTTlwcXYxaUZUc3lGS0ZULS0?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:56:35,307 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
+2026-12-26 18:56:35,722 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
+2026-12-26 18:56:35,862 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
+2026-12-26 18:56:35,862 [WARNING] __main__: Post failed, trying next candidate: Supreme's Luxury Fashion Collaborations, Ranked - Yahoo
+2026-12-26 18:56:35,862 [INFO] __main__: Picked for posting: Atelier Versace Fall 1995 Couture Collection - Vogue
+2026-12-26 18:56:35,863 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2026-12-26 18:59:00,759 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2026-12-26 18:59:00,862 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 18:59:00,937 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 18:59:01,635 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
+2026-12-26 18:59:01,770 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
+2026-12-26 18:59:01,904 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
+2026-12-26 18:59:01,904 [WARNING] __main__: Post failed, trying next candidate: Atelier Versace Fall 1995 Couture Collection - Vogue
+2026-12-26 18:59:01,904 [WARNING] __main__: All posting attempts failed this cycle
+2026-12-26 18:59:02,157 [INFO] __main__: Cycle done, exiting
