@@ -1,68 +1,51 @@
-2026-12-25 20:13:22,529 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
-2026-12-25 20:13:22,535 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,590 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,591 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
-2026-12-25 20:13:22,600 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,600 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,601 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
-2026-12-25 20:13:22,603 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,665 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,689 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,703 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,863 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-12-25 20:13:22,863 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
-2026-12-25 20:13:22,864 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
+2026-12-26 00:13:11,720 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
+2026-12-26 00:13:11,747 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 00:13:11,750 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 00:13:11,853 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
+2026-12-26 00:13:11,854 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
+2026-12-26 00:13:11,877 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
+2026-12-26 00:13:11,883 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
+2026-12-26 00:13:11,898 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
+2026-12-26 00:13:11,904 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,149 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-12-26 00:13:12,150 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,150 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,151 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,241 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-12-25 20:13:23,100 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:13:23,102 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:13:23,102 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
-2026-12-25 20:13:23,180 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:13:27,471 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:32,477 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:37,472 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:42,472 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:47,471 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:52,555 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:52,555 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
+2026-12-26 00:13:12,312 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,313 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,412 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 00:13:12,414 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
+2026-12-26 00:13:16,707 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:21,709 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:26,708 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:31,708 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:36,709 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:41,828 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:41,829 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-25 20:13:57,521 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:13:57,521 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
+2026-12-26 00:13:46,791 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:46,791 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-25 20:14:02,515 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2026-12-25 20:14:02,515 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
+2026-12-26 00:13:51,788 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:51,788 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-26 00:13:56,792 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2026-12-26 00:13:56,793 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-26 00:14:01,791 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2026-12-26 00:14:01,791 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2026-12-25 20:14:07,516 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:14:07,516 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-25 20:14:12,509 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2026-12-25 20:14:12,509 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2026-12-25 20:14:12,510 [INFO] bot.sources: Fetched 269 articles from all sources
-2026-12-25 20:14:12,522 [INFO] __main__: Candidate queued: [Hypebeast] New Arrivals From HBX: Maison Margiela
-2026-12-25 20:14:12,653 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTFAwTUt4TE1NZGtiR1RTQjZ3cEp4ZFNvMlBSNk54MVNDc2kwaVFGaUF6bnBodmxyWTlMbGRuMExwQXpHNlNvWk03QjVyRk8wa01EWVlfRXJnUVpiLWQtVDRLQU9XV2prQ29oUXUyT19ISWhZLXRYSXUw?oc=5 "HTTP/1.1 302 Found"
-2026-12-25 20:14:12,719 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTFAwTUt4TE1NZGtiR1RTQjZ3cEp4ZFNvMlBSNk54MVNDc2kwaVFGaUF6bnBodmxyWTlMbGRuMExwQXpHNlNvWk03QjVyRk8wa01EWVlfRXJnUVpiLWQtVDRLQU9XV2prQ29oUXUyT19ISWhZLXRYSXUw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:14:12,748 [INFO] __main__: Queued without images (text reserve): Rihanna's Lady Dior Ad With Baby Rocki Sparks Debate Over Child Stars, But the Brand Knows Its Customer,' Expert Says - Yahoo Lifestyle Canada
-2026-12-25 20:14:12,750 [INFO] __main__: Candidate queued: [Google News] Rihanna's Lady Dior Ad With Baby Rocki Sparks Debate Over Child Stars, But the Brand Knows Its Customer,' Expert Says - Yahoo Lifestyle Canada
-2026-12-25 20:14:12,861 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVlPR0h4UDRobEJncDQ1N0ZCSlNycjRfcE00aU5pWXJsX2Q5cHlxZmtZZ3hQRFhnZkM4Q1NXcjZwNkExQUhLWERza0h2c0NrMFNLMXF1TDlmaGhnSmgxaUpiQTVYcGxJVG02RWRWX1VpNkNSS2tRLW5DZ2VNdWdUWEhpX216eUd6OGdhZmZR?oc=5 "HTTP/1.1 302 Found"
-2026-12-25 20:14:12,942 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVlPR0h4UDRobEJncDQ1N0ZCSlNycjRfcE00aU5pWXJsX2Q5cHlxZmtZZ3hQRFhnZkM4Q1NXcjZwNkExQUhLWERza0h2c0NrMFNLMXF1TDlmaGhnSmgxaUpiQTVYcGxJVG02RWRWX1VpNkNSS2tRLW5DZ2VNdWdUWEhpX216eUd6OGdhZmZR?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:14:13,001 [INFO] __main__: Queued without images (text reserve): Lisa Gifts Louis Vuitton to Concert Staff on My Grumpy Secretary - 조선일보
-2026-12-25 20:14:13,003 [INFO] __main__: Candidate queued: [Google News] Lisa Gifts Louis Vuitton to Concert Staff on My Grumpy Secretary - 조선일보
-2026-12-25 20:14:13,091 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifEFVX3lxTE9DMzc1VU8wNUxyaUE0blBKb3JvMmNvbWExenJ1Z1F2ekFvcVo2Tlk0MUpYTHpFa1VDOEdXbDJVbXpnTW5EUkhQZmVSUFR2Y21hVmhpZENzODJtaTlIUWFwQktfTkg2eXZIOFdENFI1YlUwOVN6T3R2MVphWDk?oc=5 "HTTP/1.1 302 Found"
-2026-12-25 20:14:13,146 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifEFVX3lxTE9DMzc1VU8wNUxyaUE0blBKb3JvMmNvbWExenJ1Z1F2ekFvcVo2Tlk0MUpYTHpFa1VDOEdXbDJVbXpnTW5EUkhQZmVSUFR2Y21hVmhpZENzODJtaTlIUWFwQktfTkg2eXZIOFdENFI1YlUwOVN6T3R2MVphWDk?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:14:13,167 [INFO] __main__: Queued without images (text reserve): Christian Dior Sets Arnault Family Tender Offer at €426 a Share - Oui Speak Fashion
-2026-12-25 20:14:13,169 [INFO] __main__: Candidate queued: [Google News] Christian Dior Sets Arnault Family Tender Offer at €426 a Share - Oui Speak Fashion
-2026-12-25 20:14:13,269 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMibkFVX3lxTE5fNFVVSFlyUUVNSk9lNjk4Nl90NFgwS1FfSXRHTy0yZEJHbkZqLXZyLVE5SGtTT0tWWU9yeUJTRWYtQ1VFOS1lSUpzM0RlV0NGdGx3eS1ieWJpZTJKMlRMY0xCZHdCZ2p5aUFXNjZB?oc=5 "HTTP/1.1 302 Found"
-2026-12-25 20:14:13,323 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMibkFVX3lxTE5fNFVVSFlyUUVNSk9lNjk4Nl90NFgwS1FfSXRHTy0yZEJHbkZqLXZyLVE5SGtTT0tWWU9yeUJTRWYtQ1VFOS1lSUpzM0RlV0NGdGx3eS1ieWJpZTJKMlRMY0xCZHdCZ2p5aUFXNjZB?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:14:13,347 [INFO] __main__: Queued without images (text reserve): BLACKPINK Lisa — Surprises US Staff with Luxury Louis Vuitton Gifts - The Korea Daily
-2026-12-25 20:14:13,349 [INFO] __main__: Candidate queued: [Google News] BLACKPINK Lisa — Surprises US Staff with Luxury Louis Vuitton Gifts - The Korea Daily
-2026-12-25 20:14:13,466 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE1HS19iWGViSS1QeHpWLVZBckw1cWo2cVpBRTdDS1ZzODRjVUJWRlJjNW1FbmJZN1lQSjV5dS1pMjR3dFRGRF9vbWhUcWZQeGIzVG5rM1RNZFNTTVQ3bHNDVk9vc0tYa0hKVm9JVnRWWXNfNVM1LURsXw?oc=5 "HTTP/1.1 302 Found"
-2026-12-25 20:14:13,543 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE1HS19iWGViSS1QeHpWLVZBckw1cWo2cVpBRTdDS1ZzODRjVUJWRlJjNW1FbmJZN1lQSjV5dS1pMjR3dFRGRF9vbWhUcWZQeGIzVG5rM1RNZFNTTVQ3bHNDVk9vc0tYa0hKVm9JVnRWWXNfNVM1LURsXw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:14:13,573 [INFO] __main__: Queued without images (text reserve): New Arrivals From HBX: Maison Margiela - Hypebeast
-2026-12-25 20:14:13,577 [INFO] __main__: Candidate queued: [Google News] New Arrivals From HBX: Maison Margiela - Hypebeast
-2026-12-25 20:14:13,672 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V2xnTW9oRTVudFVoWUdtY2Juc2k4YkpJSEwxVk1GbjdTWDBTSjM2QVBLX0daN1dqZnFuWGFXMEJhWFNRQ1M3ZzdEUnBSdEZTblFmWQ?oc=5 "HTTP/1.1 302 Found"
-2026-12-25 20:14:13,739 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE45V2xnTW9oRTVudFVoWUdtY2Juc2k4YkpJSEwxVk1GbjdTWDBTSjM2QVBLX0daN1dqZnFuWGFXMEJhWFNRQ1M3ZzdEUnBSdEZTblFmWQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2026-12-25 20:14:13,762 [INFO] __main__: Queued without images (text reserve): Chrome Hearts FOTI Astronaut Scull Print Tee "Black" - SNKRDUNK
-2026-12-25 20:14:13,763 [INFO] __main__: Candidate queued: [Google News] Chrome Hearts FOTI Astronaut Scull Print Tee "Black" - SNKRDUNK
-2026-12-25 20:14:13,771 [INFO] __main__: New candidates this cycle: 7
-2026-12-25 20:14:13,772 [INFO] __main__: Вне окна постинга (10:00–23:00 Europe/Moscow) — только собираем новости
-2026-12-25 20:14:13,775 [INFO] __main__: Cycle done, exiting
+2026-12-26 00:14:01,791 [INFO] bot.sources: Fetched 269 articles from all sources
+2026-12-26 00:14:01,877 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNOaHVRckw0YnhUUFFDUTAwS0tMRDAtZG5qZ2Z6QTM1aEtCamhqMnJFV0dpTnA1dFBDVll1SnRNRHM0aGJmU3ZyQzl2Q21vNFBOVW9EekM1eC01c21iVEd6c0YzcERQU2RnMEFSUTQwcWwzZVkzRXRYT0JWbnhSRjJMSEJWS0liNkdYMV9B?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 00:14:01,935 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNOaHVRckw0YnhUUFFDUTAwS0tMRDAtZG5qZ2Z6QTM1aEtCamhqMnJFV0dpTnA1dFBDVll1SnRNRHM0aGJmU3ZyQzl2Q21vNFBOVW9EekM1eC01c21iVEd6c0YzcERQU2RnMEFSUTQwcWwzZVkzRXRYT0JWbnhSRjJMSEJWS0liNkdYMV9B?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 00:14:01,947 [INFO] __main__: Queued without images (text reserve): Louis Vuitton Adds Women’s Accessories to Its Keith Haring Collection - Oui Speak Fashion
+2026-12-26 00:14:01,949 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton Adds Women’s Accessories to Its Keith Haring Collection - Oui Speak Fashion
+2026-12-26 00:14:02,021 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTFBTSWJkc0pGcTJqalBxZlMtX01sdmtDckdjQWNxYWJoeWFCTzFXRXphMWdsYkNOdHVaX0ZuMUM1QTNZdl9kWEhydjg3WTdFRUZRNnVHYmI4RkZyVGJCUVMzYXhTOVc3bmlhcHlyMzVrcjZYUUhMeTdZ?oc=5 "HTTP/1.1 302 Found"
+2026-12-26 00:14:02,086 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTFBTSWJkc0pGcTJqalBxZlMtX01sdmtDckdjQWNxYWJoeWFCTzFXRXphMWdsYkNOdHVaX0ZuMUM1QTNZdl9kWEhydjg3WTdFRUZRNnVHYmI4RkZyVGJCUVMzYXhTOVc3bmlhcHlyMzVrcjZYUUhMeTdZ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2026-12-26 00:14:02,096 [INFO] __main__: Queued without images (text reserve): This Week in Retail: Frasers Raises Burberry Exposure, H&M to Close Singapore Store, Pal Zileri Enters Oceania, SHEIN India Faces Music Order, Unilever Ventures Backs Mainrōse - RETAILBOSS | Substack
+2026-12-26 00:14:02,098 [INFO] __main__: Candidate queued: [Google News] This Week in Retail: Frasers Raises Burberry Exposure, H&M to Close Singapore Store, Pal Zileri Enters Oceania, SHEIN India Faces Music Order, Unilever Ventures Backs Mainrōse - RETAILBOSS | Substack
+2026-12-26 00:14:02,110 [INFO] __main__: New candidates this cycle: 2
+2026-12-26 00:14:02,111 [INFO] __main__: Вне окна постинга (10:00–23:00 Europe/Moscow) — только собираем новости
+2026-12-26 00:14:02,114 [INFO] __main__: Cycle done, exiting
