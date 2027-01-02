@@ -1,86 +1,81 @@
-2027-01-01 21:52:39,887 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
-2027-01-01 21:52:39,901 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
-2027-01-01 21:52:39,954 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
-2027-01-01 21:52:39,968 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
-2027-01-01 21:52:39,989 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
-2027-01-01 21:52:40,004 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,005 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,044 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,045 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,046 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
-2027-01-01 21:52:40,047 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2027-01-01 21:52:40,088 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
+2027-01-02 14:23:32,905 [INFO] httpx: HTTP Request: GET https://hypebeast.com/feed "HTTP/1.1 200 OK"
+2027-01-02 14:23:32,948 [INFO] httpx: HTTP Request: GET https://sneakernews.com/feed/ "HTTP/1.1 200 OK"
+2027-01-02 14:23:32,949 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feed/ "HTTP/1.1 301 Moved Permanently"
+2027-01-02 14:23:32,950 [INFO] httpx: HTTP Request: GET https://www.nicekicks.com/feed/ "HTTP/1.1 200 OK"
+2027-01-02 14:23:32,951 [INFO] httpx: HTTP Request: GET https://fashionista.com/feed "HTTP/1.1 308 Permanent Redirect"
+2027-01-02 14:23:32,953 [INFO] httpx: HTTP Request: GET https://www.vogue.com/feed/rss "HTTP/1.1 200 OK"
+2027-01-02 14:23:32,954 [INFO] httpx: HTTP Request: GET https://www.gq.com/feed/rss "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,059 [WARNING] bot.sources: RSS Sole Collector failed: [Errno -2] Name or service not known
+2027-01-02 14:23:33,072 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,284 [INFO] httpx: HTTP Request: GET https://wwd.com/feed/ "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,285 [INFO] httpx: HTTP Request: GET https://www.highsnobiety.com/feeds/rss "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,286 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/streetwear/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2027-01-02 14:23:33,286 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,304 [WARNING] bot.sources: Reddit r/streetwear failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/streetwear/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2027-01-01 21:52:40,102 [INFO] httpx: HTTP Request: GET https://fashionista.com/.rss/feed/28e21eb8-20ac-4617-a448-e845081591ca.xml "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,271 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,312 [INFO] httpx: HTTP Request: GET https://fashionweekdaily.com/feed/ "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,444 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,493 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:52:40,572 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:52:44,785 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:52:49,787 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:52:54,896 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:52:59,786 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:53:04,786 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
-2027-01-01 21:53:04,786 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
+2027-01-02 14:23:33,367 [INFO] httpx: HTTP Request: GET https://hypebae.com/feed "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,543 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=gucci%20OR%20%22louis%20vuitton%22%20OR%20balenciaga%20OR%20prada%20OR%20dior&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,588 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=bape%20OR%20%22a%20bathing%20ape%22%20OR%20supreme%20OR%20%22off-white%22%20OR%20vetements&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:23:33,589 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/search?q=%22raf%20simons%22%20OR%20%22rick%20owens%22%20OR%20margiela%20OR%20loewe%20OR%20%22stone%20island%22%20OR%20%22chrome%20hearts%22%20OR%20burberry%20OR%20versace&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:23:37,735 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:23:42,737 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:23:47,737 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:23:52,735 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:23:57,735 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:24:02,782 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 404 Not Found"
+2027-01-02 14:24:02,783 [WARNING] bot.sources: Reddit r/fashion failed: Client error '404 Not Found' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
-2027-01-01 21:53:09,879 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/fashion/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:53:09,880 [WARNING] bot.sources: Reddit r/fashion failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/fashion/hot.rss?limit=25'
+2027-01-02 14:24:07,759 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:24:07,760 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2027-01-01 21:53:14,856 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/supremeclothing/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:53:14,856 [WARNING] bot.sources: Reddit r/supremeclothing failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/supremeclothing/hot.rss?limit=25'
+2027-01-02 14:24:12,760 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:24:12,761 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2027-01-01 21:53:19,995 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/rafsimons/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:53:19,995 [WARNING] bot.sources: Reddit r/rafsimons failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/rafsimons/hot.rss?limit=25'
+2027-01-02 14:24:17,758 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:24:17,758 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2027-01-01 21:53:24,855 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/balenciaga/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
-2027-01-01 21:53:24,855 [WARNING] bot.sources: Reddit r/balenciaga failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/balenciaga/hot.rss?limit=25'
+2027-01-02 14:24:22,758 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/bapeheads/hot.rss?limit=25 "HTTP/1.1 429 Too Many Requests"
+2027-01-02 14:24:22,758 [WARNING] bot.sources: Reddit r/bapeheads failed: Client error '429 Too Many Requests' for url 'https://www.reddit.com/r/bapeheads/hot.rss?limit=25'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-2027-01-01 21:53:24,855 [INFO] bot.sources: Fetched 270 articles from all sources
-2027-01-01 21:53:24,975 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlRBOV91TmpHSEEyTUU3WktxbkJFNnhOS0hXNER2cGJRX3o0Z3NnQzB0aHhSaWxsWkdWY2I1UVBtcThNbC04WFcxVWpNRGZSUjR6ZTRuVWw5R2J5QmVUR0hGVXdYbGh2Zk1POXhBYW5Ucjk5cUJDd1puNERrT0c4YVFHSGIwelJBYzduRzdOcTBlLTJUXzlNaEFvTDFLTzQxOHdlYlJR?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:25,058 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlRBOV91TmpHSEEyTUU3WktxbkJFNnhOS0hXNER2cGJRX3o0Z3NnQzB0aHhSaWxsWkdWY2I1UVBtcThNbC04WFcxVWpNRGZSUjR6ZTRuVWw5R2J5QmVUR0hGVXdYbGh2Zk1POXhBYW5Ucjk5cUJDd1puNERrT0c4YVFHSGIwelJBYzduRzdOcTBlLTJUXzlNaEFvTDFLTzQxOHdlYlJR?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:25,084 [INFO] __main__: Queued without images (text reserve): Gucci has ‘unlimited aura’ online – so why aren’t people buying? - The Guardian
-2027-01-01 21:53:25,085 [INFO] __main__: Candidate queued: [Google News] Gucci has ‘unlimited aura’ online – so why aren’t people buying? - The Guardian
-2027-01-01 21:53:25,203 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMihwFBVV95cUxNSU0zN1NTZzR3cjdtN2FvNExvWEFPUWtsMUU4OGk5dEpzMjBGX3NmU2wyT3VtdmtBS2c5LXBBeW1Pdlp2T0lXOVcwVDBkcW4tZ0RZcVdLODRxRVhyZzM0ektmdUpKNkFGUHU0WWY5bk9kYU5pcXpGNVdBQ1VnbVVYWXJmemxMRXc?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:25,308 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMihwFBVV95cUxNSU0zN1NTZzR3cjdtN2FvNExvWEFPUWtsMUU4OGk5dEpzMjBGX3NmU2wyT3VtdmtBS2c5LXBBeW1Pdlp2T0lXOVcwVDBkcW4tZ0RZcVdLODRxRVhyZzM0ektmdUpKNkFGUHU0WWY5bk9kYU5pcXpGNVdBQ1VnbVVYWXJmemxMRXc?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:25,329 [INFO] __main__: Queued without images (text reserve): Louis Vuitton Brings Keith Haring’s Art From the Gallery Wall to Your Wardrobe - ELLE
-2027-01-01 21:53:25,330 [INFO] __main__: Candidate queued: [Google News] Louis Vuitton Brings Keith Haring’s Art From the Gallery Wall to Your Wardrobe - ELLE
-2027-01-01 21:53:25,422 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmcyWWZaWUdGOXdGR2xmcVBPWms1T0xCNlJWTm9PaTNVZTNmQkowMDg3VXFIeDdKeEZWMk83ZzZ6MEk2WWhDVkRhVWVJWWxzSzJlSzF4UjcweTZfTk1wYmlfMGxYdUFWa24yYTZMclMyQ2NsTm55aVpWQ2hyU1dmZHJwakU4d2FiZDQzcmZFdFRtUVg0U3hEZE5FTlZEdDQ3R2hlT2FRMkNXekdfQWc?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:25,512 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmcyWWZaWUdGOXdGR2xmcVBPWms1T0xCNlJWTm9PaTNVZTNmQkowMDg3VXFIeDdKeEZWMk83ZzZ6MEk2WWhDVkRhVWVJWWxzSzJlSzF4UjcweTZfTk1wYmlfMGxYdUFWa24yYTZMclMyQ2NsTm55aVpWQ2hyU1dmZHJwakU4d2FiZDQzcmZFdFRtUVg0U3hEZE5FTlZEdDQ3R2hlT2FRMkNXekdfQWc?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:25,538 [INFO] __main__: Queued without images (text reserve): Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors - Variety
-2027-01-01 21:53:25,539 [INFO] __main__: Candidate queued: [Google News] Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors - Variety
-2027-01-01 21:53:25,634 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjFSeERkUUdNSmlwUHh1a003b01JQzJhUXR5T0lrQXI2ZkxsM3FjZ3BfNmlFeFdGZjhGWGpiZ1dBM184QlhuQXM1bTFDMmRZaDJaSWFUTlhZbnhzRzRycVowREhSb2tVeWFVdWdfeUJVZGJkYmNjVDhpUmRlbWVEcmVEdmdJUm5BX0NUUERLY1kwLUFMdk80a1N2TW5SZThaUk1kNDlTejVFYlFpMHdvZG5wQk1KZm8?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:25,782 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMitwFBVV95cUxOQjFSeERkUUdNSmlwUHh1a003b01JQzJhUXR5T0lrQXI2ZkxsM3FjZ3BfNmlFeFdGZjhGWGpiZ1dBM184QlhuQXM1bTFDMmRZaDJaSWFUTlhZbnhzRzRycVowREhSb2tVeWFVdWdfeUJVZGJkYmNjVDhpUmRlbWVEcmVEdmdJUm5BX0NUUERLY1kwLUFMdk80a1N2TW5SZThaUk1kNDlTejVFYlFpMHdvZG5wQk1KZm8?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:25,809 [INFO] __main__: Queued without images (text reserve): Wikipedia Edits and Prada Photos Follow Millennial Governors to Their New Gigs - WSJ
-2027-01-01 21:53:25,810 [INFO] __main__: Candidate queued: [Google News] Wikipedia Edits and Prada Photos Follow Millennial Governors to Their New Gigs - WSJ
-2027-01-01 21:53:25,892 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxQRG50d1lmWXY1TC1VRzZjazhZaVY0X1NvLXI4MUVvdU12YUYyd3Rnc1A0RDNzeGRrRmVpT2hXUTZRcmhRZ2hEcGQxSDFMT2haSHppTThGNUpvd3JVQ2Qxb3ZiTEtUcURGOE4tQUE2aTRqNzB3S3k4MDB1dmRFRTQ0Q0JzUEVBdnFzQlV5SFl0LVR3SkJHdmlDOA?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:25,968 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxQRG50d1lmWXY1TC1VRzZjazhZaVY0X1NvLXI4MUVvdU12YUYyd3Rnc1A0RDNzeGRrRmVpT2hXUTZRcmhRZ2hEcGQxSDFMT2haSHppTThGNUpvd3JVQ2Qxb3ZiTEtUcURGOE4tQUE2aTRqNzB3S3k4MDB1dmRFRTQ0Q0JzUEVBdnFzQlV5SFl0LVR3SkJHdmlDOA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:25,982 [INFO] __main__: Queued without images (text reserve): Gucci owner threw out 157,000 luxury items in 2025. Here's why. - Yahoo Finance
-2027-01-01 21:53:25,984 [INFO] __main__: Candidate queued: [Google News] Gucci owner threw out 157,000 luxury items in 2025. Here's why. - Yahoo Finance
-2027-01-01 21:53:26,064 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3ZXS3VHVVpzNFF5TXpiMVJkU3Uxemh6dlZVRmJZTjlJM3ptYzh6MmVmNktfMElsWVRuU25mSC15eXB3SmJOeUVCM3BrZDQtYmNKS28tZTFYaXVIZVRFN05JMmxrUUlyZ2tTaXBWdk5pVS1va2FfT2hNMFZ3dDFqR25WYkhQNlJsY0pCUTNaRFVBTVJtcS05eXAtR0U?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:26,154 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3ZXS3VHVVpzNFF5TXpiMVJkU3Uxemh6dlZVRmJZTjlJM3ptYzh6MmVmNktfMElsWVRuU25mSC15eXB3SmJOeUVCM3BrZDQtYmNKS28tZTFYaXVIZVRFN05JMmxrUUlyZ2tTaXBWdk5pVS1va2FfT2hNMFZ3dDFqR25WYkhQNlJsY0pCUTNaRFVBTVJtcS05eXAtR0U?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:26,177 [INFO] __main__: Queued without images (text reserve): Anne Hathaway drops major hint about ‘Devil Wears Prada 3’: ‘I happen to have information’ - Page Six
-2027-01-01 21:53:26,178 [INFO] __main__: Candidate queued: [Google News] Anne Hathaway drops major hint about ‘Devil Wears Prada 3’: ‘I happen to have information’ - Page Six
-2027-01-01 21:53:26,260 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMigwFBVV95cUxPNnlWNFVMVldkR2xVVnJ6eUhvMlZ0TXE3Vk9vRGlLWlNKNlpVTjlzbmE5bmg0TjNFeUhGc3R4UVBQVEdXUThuLVBMTHJnZEZZR2duVGhvMlAyQTJUSmRXWlpXM2lvcnBRbE13ZGs5X0JRV29Uc0VNUm0zS2N3NlBDVXoxMA?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:26,342 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMigwFBVV95cUxPNnlWNFVMVldkR2xVVnJ6eUhvMlZ0TXE3Vk9vRGlLWlNKNlpVTjlzbmE5bmg0TjNFeUhGc3R4UVBQVEdXUThuLVBMTHJnZEZZR2duVGhvMlAyQTJUSmRXWlpXM2lvcnBRbE13ZGs5X0JRV29Uc0VNUm0zS2N3NlBDVXoxMA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:26,354 [INFO] __main__: Queued without images (text reserve): Devil Wears Prada 3 Plans Confirmed By Anne Hathaway After Record-Setting Box Office Run - ScreenRant
-2027-01-01 21:53:26,355 [INFO] __main__: Candidate queued: [Google News] Devil Wears Prada 3 Plans Confirmed By Anne Hathaway After Record-Setting Box Office Run - ScreenRant
-2027-01-01 21:53:26,453 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifkFVX3lxTE4yWFBiTTcxNHhEWWdpNlc0OHZOZHQ5ZWxkcHEzdXNnUWVXTXJrWXd5ZEpWV2tFSFRNSjNqQjJkUF9ReEx1STVnSTlYemtCcjFISGtGbE9WZFBLQ3RBQVFwYjM0dEN1OXEzVHVsTG94NnB1UENOc2tINGlJUWVTdw?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:26,627 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifkFVX3lxTE4yWFBiTTcxNHhEWWdpNlc0OHZOZHQ5ZWxkcHEzdXNnUWVXTXJrWXd5ZEpWV2tFSFRNSjNqQjJkUF9ReEx1STVnSTlYemtCcjFISGtGbE9WZFBLQ3RBQVFwYjM0dEN1OXEzVHVsTG94NnB1UENOc2tINGlJUWVTdw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:26,649 [INFO] __main__: Queued without images (text reserve): Kering’s CEO Apologizes to Gucci Clients, eBay Placed Chanel Third Amongst Most Purchased Luxury Brands, DXL Shareholders Reject FullBeauty Merger and ASICS India Sales Rise 42% - RETAILBOSS | Substack
-2027-01-01 21:53:26,650 [INFO] __main__: Candidate queued: [Google News] Kering’s CEO Apologizes to Gucci Clients, eBay Placed Chanel Third Amongst Most Purchased Luxury Brands, DXL Shareholders Reject FullBeauty Merger and ASICS India Sales Rise 42% - RETAILBOSS | Substack
-2027-01-01 21:53:26,733 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMicEFVX3lxTFB4eHNEYjNaWlcxZEN6dTR1RFJBekkwQU1CdXdzam1FYk1JSnZTc0YtMlduRDJQZHdMWHhmMHUtMW1pSmtOZEFRUEttMmM0ZlBPdDMwWFVLdWw1WTFLM3FNZ2FZcXN2enV2cUxTU1VOajM?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:26,831 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMicEFVX3lxTFB4eHNEYjNaWlcxZEN6dTR1RFJBekkwQU1CdXdzam1FYk1JSnZTc0YtMlduRDJQZHdMWHhmMHUtMW1pSmtOZEFRUEttMmM0ZlBPdDMwWFVLdWw1WTFLM3FNZ2FZcXN2enV2cUxTU1VOajM?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:26,843 [INFO] __main__: Queued without images (text reserve): Harley Allen Loewe Obituary Dec 30, 2026 - Kolden Funeral Services
-2027-01-01 21:53:26,844 [INFO] __main__: Candidate queued: [Google News] Harley Allen Loewe Obituary Dec 30, 2026 - Kolden Funeral Services
-2027-01-01 21:53:26,927 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE5waHhQRVdVMjRnZWxmUElHQWFKaHdfWXpnaWZaSFRiWE9qQkZiRnFkMFZqU3FpR01kOGlBeFNwSXIyaDZnV3NqSDJXRXU3aG5JaTJBeHJ4ek83bHFaeks5NGVCd2x1bC1zY1dydERLMWZ6OW5semFZRA?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:27,005 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE5waHhQRVdVMjRnZWxmUElHQWFKaHdfWXpnaWZaSFRiWE9qQkZiRnFkMFZqU3FpR01kOGlBeFNwSXIyaDZnV3NqSDJXRXU3aG5JaTJBeHJ4ek83bHFaeks5NGVCd2x1bC1zY1dydERLMWZ6OW5semFZRA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:27,028 [INFO] __main__: Queued without images (text reserve): Creative Director Debuts 2027: Hermès, Versace, Balenciaga - Haute Living
-2027-01-01 21:53:27,029 [INFO] __main__: Candidate queued: [Google News] Creative Director Debuts 2027: Hermès, Versace, Balenciaga - Haute Living
-2027-01-01 21:53:27,126 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVhIQlBOTkEwRDJyTEx2UTdERXdSSk10dVdtejBsNm02ZkYwbkFMVXhMZ1dGVVNVUDNVTTJEci0wcXlVd3RzaVBKMG1UY3ZKWjRVdjdmc2ZWeTVVbndVLVJ4dUc4QVhIMGQwamdBQUU0TERZSnZwUHBlZmI1TE1tSQ?oc=5 "HTTP/1.1 302 Found"
-2027-01-01 21:53:27,213 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVhIQlBOTkEwRDJyTEx2UTdERXdSSk10dVdtejBsNm02ZkYwbkFMVXhMZ1dGVVNVUDNVTTJEci0wcXlVd3RzaVBKMG1UY3ZKWjRVdjdmc2ZWeTVVbndVLVJ4dUc4QVhIMGQwamdBQUU0TERZSnZwUHBlZmI1TE1tSQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
-2027-01-01 21:53:27,236 [INFO] __main__: Queued without images (text reserve): Versace’s former Milan headquarters is becoming a hotel: from €1,248 a night, bookable for March 2027 - La Revue des Hôtels
-2027-01-01 21:53:27,237 [INFO] __main__: Candidate queued: [Google News] Versace’s former Milan headquarters is becoming a hotel: from €1,248 a night, bookable for March 2027 - La Revue des Hôtels
-2027-01-01 21:53:27,245 [INFO] __main__: New candidates this cycle: 11
-2027-01-01 21:53:27,246 [INFO] __main__: Вне окна постинга (10:00–23:00 Europe/Moscow) — только собираем новости
-2027-01-01 21:53:27,246 [INFO] __main__: Cycle done, exiting
+2027-01-02 14:24:22,759 [INFO] bot.sources: Fetched 270 articles from all sources
+2027-01-02 14:24:22,836 [INFO] __main__: Candidate queued: [Hypebeast] Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day
+2027-01-02 14:24:22,839 [INFO] __main__: Candidate queued: [Hypebeast] Kering Sent 157,000 Unsold Products for Recycling in 2025
+2027-01-02 14:24:22,923 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnR4aTY3TWtzaE13NHdlcEdheWpwWGtENE5IRjhDNXp4b2tWRnhvQ0lBT1RyZXY5MFBGV0hBUFY5VW9QRkFkQ0RKblhpOXNIOG5Uc3ctR0ZDby1SZTZJS1dEOGJzRFV1c1Bmb2FXQko5RkZ6TDdSdW40VGZhUlduSW1xUXQ5ck1DeDgtMmcxZFVWaDM4NTJOcEQ2Nlo5NzZsR0dWTFQ1R04?oc=5 "HTTP/1.1 302 Found"
+2027-01-02 14:24:22,976 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnR4aTY3TWtzaE13NHdlcEdheWpwWGtENE5IRjhDNXp4b2tWRnhvQ0lBT1RyZXY5MFBGV0hBUFY5VW9QRkFkQ0RKblhpOXNIOG5Uc3ctR0ZDby1SZTZJS1dEOGJzRFV1c1Bmb2FXQko5RkZ6TDdSdW40VGZhUlduSW1xUXQ5ck1DeDgtMmcxZFVWaDM4NTJOcEQ2Nlo5NzZsR0dWTFQ1R04?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:24:22,998 [INFO] __main__: Queued without images (text reserve): Dior Johnson leads UCF into Big 12 opener against Utah - CBS Sports
+2027-01-02 14:24:23,000 [INFO] __main__: Candidate queued: [Google News] Dior Johnson leads UCF into Big 12 opener against Utah - CBS Sports
+2027-01-02 14:24:23,059 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifEFVX3lxTFBnVnV0UnpIYWNYdDdUeDc1RTAzUkd0alYzcFlOZFc2V3ZFaWcyYVV6LXlHWHJuTTlMWFhYZkxGVmpad19VaHU1SGdfLURwaTdLX1NwTnNkM1dKU2JZLUtkNnJybC0zS0thajdWVlJSUUQ5bFd0TWRTSVVZSzA?oc=5 "HTTP/1.1 302 Found"
+2027-01-02 14:24:23,117 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMifEFVX3lxTFBnVnV0UnpIYWNYdDdUeDc1RTAzUkd0alYzcFlOZFc2V3ZFaWcyYVV6LXlHWHJuTTlMWFhYZkxGVmpad19VaHU1SGdfLURwaTdLX1NwTnNkM1dKU2JZLUtkNnJybC0zS0thajdWVlJSUUQ5bFd0TWRTSVVZSzA?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:24:23,139 [INFO] __main__: Queued without images (text reserve): Lady Dior 2027 Campaign: Rihanna’s New Solo Portraits - Haute Living
+2027-01-02 14:24:23,141 [INFO] __main__: Candidate queued: [Google News] Lady Dior 2027 Campaign: Rihanna’s New Solo Portraits - Haute Living
+2027-01-02 14:24:23,210 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMirAFBVV95cUxQejJEQWZJdkxkblZ6TjE0Zm1Sd040OXR5WHgyRHMwZENfTnNPeVM3Xzh4M184WjgxV0w4QW56UXJVRTdBOHhqMTl1bmFsaXhoWm10UGp5bHp6dTB1WXM0a3dNaDZERVprMXppbjFmdnE2MThJTWpZcmlxQUtDajJlbG9vSVpOS0dDT2RyWGZnbFVuc0sweVdqOVRwYVZpRzkwb0NVcTBmb0dRTmNk?oc=5 "HTTP/1.1 302 Found"
+2027-01-02 14:24:23,278 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMirAFBVV95cUxQejJEQWZJdkxkblZ6TjE0Zm1Sd040OXR5WHgyRHMwZENfTnNPeVM3Xzh4M184WjgxV0w4QW56UXJVRTdBOHhqMTl1bmFsaXhoWm10UGp5bHp6dTB1WXM0a3dNaDZERVprMXppbjFmdnE2MThJTWpZcmlxQUtDajJlbG9vSVpOS0dDT2RyWGZnbFVuc0sweVdqOVRwYVZpRzkwb0NVcTBmb0dRTmNk?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:24:23,294 [INFO] __main__: Queued without images (text reserve): Gucci CEO apologizes after calling luxury shoppers 'crazy' and saying they were milked ‘like cows’ - The American Bazaar
+2027-01-02 14:24:23,296 [INFO] __main__: Candidate queued: [Google News] Gucci CEO apologizes after calling luxury shoppers 'crazy' and saying they were milked ‘like cows’ - The American Bazaar
+2027-01-02 14:24:23,357 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE9rdlNGZmFwQlRsMmk3SnZQT3hleTkzYWhVNWZzRElLNkRsd2pKdWVYWWREMGo1WFNtX0ZwVWhabXhqM1ZiRnZYUTFvZ0Y5T2VTcXdLVnVjeGdsTVRWSzA5NW5hMHJUMER0MUZwUVQ3SUFiM2FWZmN4UQ?oc=5 "HTTP/1.1 302 Found"
+2027-01-02 14:24:23,433 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE9rdlNGZmFwQlRsMmk3SnZQT3hleTkzYWhVNWZzRElLNkRsd2pKdWVYWWREMGo1WFNtX0ZwVWhabXhqM1ZiRnZYUTFvZ0Y5T2VTcXdLVnVjeGdsTVRWSzA5NW5hMHJUMER0MUZwUVQ3SUFiM2FWZmN4UQ?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:24:23,452 [INFO] __main__: Queued without images (text reserve): New Video: Ceechynaa – ‘Burberry Coat’ - That Grape Juice
+2027-01-02 14:24:23,453 [INFO] __main__: Candidate queued: [Google News] New Video: Ceechynaa – ‘Burberry Coat’ - That Grape Juice
+2027-01-02 14:24:23,512 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NRmVfMU1wRkhOLS1WTHdZSFAySnNScVN2SS1zc1cwc3UtempfbkpEMlVFNVlFNXAwVzJtTW9LeHVhbElPTUVoam9KQ0NBazlXV0pCZw?oc=5 "HTTP/1.1 302 Found"
+2027-01-02 14:24:23,576 [INFO] httpx: HTTP Request: GET https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NRmVfMU1wRkhOLS1WTHdZSFAySnNScVN2SS1zc1cwc3UtempfbkpEMlVFNVlFNXAwVzJtTW9LeHVhbElPTUVoam9KQ0NBazlXV0pCZw?oc=5&hl=en-US&gl=US&ceid=US:en "HTTP/1.1 200 OK"
+2027-01-02 14:24:23,599 [INFO] __main__: Queued without images (text reserve): Stone Island 61151 Cotton Fleece Garment Dyed Crewneck Sweatshirt - 22SS "Ice" - SNKRDUNK
+2027-01-02 14:24:23,600 [INFO] __main__: Candidate queued: [Google News] Stone Island 61151 Cotton Fleece Garment Dyed Crewneck Sweatshirt - 22SS "Ice" - SNKRDUNK
+2027-01-02 14:24:23,605 [INFO] __main__: New candidates this cycle: 7
+2027-01-02 14:24:23,606 [INFO] __main__: Picked for posting: Kering Sent 157,000 Unsold Products for Recycling in 2025
+2027-01-02 14:24:23,628 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2027-01-02 14:24:35,723 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2027-01-02 14:24:35,883 [INFO] httpx: HTTP Request: GET https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fkering-gucci-nyc-00.jpg?w=800&cbr=1&q=90&fit=max "HTTP/1.1 200 OK"
+2027-01-02 14:24:39,424 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
+2027-01-02 14:24:39,783 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
+2027-01-02 14:24:39,876 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
+2027-01-02 14:24:39,876 [WARNING] __main__: Post failed, trying next candidate: Kering Sent 157,000 Unsold Products for Recycling in 2025
+2027-01-02 14:24:39,876 [INFO] __main__: Picked for posting: Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day
+2027-01-02 14:24:39,876 [INFO] google_genai.models: AFC is enabled with max remote calls: 10.
+2027-01-02 14:24:49,296 [INFO] httpx2: HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.8-flash:generateContent "HTTP/1.1 200 OK"
+2027-01-02 14:24:49,440 [INFO] httpx: HTTP Request: GET https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F02%2Fnike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max "HTTP/1.1 200 OK"
+2027-01-02 14:24:49,712 [WARNING] bot.publisher: Media group failed (Telegram server says - Unauthorized), trying single photo
+2027-01-02 14:24:49,802 [WARNING] bot.publisher: Single photo failed: Telegram server says - Unauthorized
+2027-01-02 14:24:49,892 [ERROR] bot.publisher: Failed to send even text message: Telegram server says - Unauthorized
+2027-01-02 14:24:49,892 [WARNING] __main__: Post failed, trying next candidate: Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day
+2027-01-02 14:24:49,892 [WARNING] __main__: All posting attempts failed this cycle
+2027-01-02 14:24:50,144 [INFO] __main__: Cycle done, exiting
